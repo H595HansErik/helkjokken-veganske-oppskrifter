@@ -1,0 +1,1522 @@
+{
+  "version": 1,
+  "updated": "2026-05-12",
+  "_notes": "Helkjøkken vegansk – oppskriftsbibliotek. Rediger fritt. ID-er er evige – slettede skal IKKE gjenbrukes. Felter som starter med understrek (_notes, _template) ignoreres av appen.",
+  "_template": {
+    "id": "f99",
+    "category": "frokost",
+    "name": "Eksempel-oppskrift",
+    "subtitle": "Kort beskrivelse på en linje",
+    "time": "20 min",
+    "macros": { "kcal": 0, "protein": 0, "karb": 0, "fett": 0 },
+    "ingredients": [
+      { "a": "≈100 g", "i": "ingrediens med vekt", "n": "ingrediens", "v": 100, "u": "g" },
+      { "section": "Valgfri seksjon-overskrift" },
+      { "a": "", "i": "ingrediens uten vekt (krydder etc)" }
+    ],
+    "method": [
+      "Trinn 1.",
+      "Trinn 2."
+    ]
+  },
+  "recipes": {
+    "frokost": [
+      {
+        "id": "f1",
+        "category": "frokost",
+        "name": "Tofu-eggerøre med sprøstekt tempeh-bacon",
+        "subtitle": "Med kala namak, kurkuma og smørstekte cherrytomater på surdeig",
+        "time": "20 min",
+        "macros": { "kcal": 580, "protein": 32, "karb": 56, "fett": 24 },
+        "ingredients": [
+          { "a": "≈120 g", "i": "extra firm tofu", "n": "tofu", "v": 120, "u": "g" },
+          { "a": "≈25 g", "i": "tempeh, i tynne strimler", "n": "tempeh", "v": 25, "u": "g" },
+          { "a": "1 ss", "i": "cashewfløte eller havrekrem", "n": "cashewfløte", "v": 15, "u": "g" },
+          { "a": "1 tommel", "i": "vegansk smør (eggerøre)", "n": "vegansk smør", "v": 12, "u": "g" },
+          { "a": "1 ts", "i": "vegansk smør (brød)", "n": "vegansk smør", "v": 5, "u": "g" },
+          { "a": "1 skive", "i": "surdeigsbrød (~60 g)", "n": "surdeigsbrød", "v": 60, "u": "g" },
+          { "a": "1 neve", "i": "cherrytomater (~100 g)", "n": "cherrytomater", "v": 100, "u": "g" },
+          { "a": "2 ts", "i": "tamari (1 til marinade, 1 til eggerøre)" },
+          { "a": "1 ts", "i": "lønnesirup (tempeh-marinade)" },
+          { "a": "½ ts", "i": "røkt paprika (tempeh-marinade)" },
+          { "a": "½ ts", "i": "kala namak (svart salt)" },
+          { "a": "½ ts", "i": "kurkuma" },
+          { "a": "", "i": "fersk gressløk, flaksalt og grov pepper" }
+        ],
+        "method": [
+          "Bland 1 ts tamari, lønnesirup og røkt paprika i en liten bolle. Vend tempeh-strimlene i marinaden og la trekke i 5 min.",
+          "Stek de marinerte tempeh-strimlene i en tørr panne på middels høy varme til de er sprø og karamelliserte (~3 min per side). Legg på et fat og hold varmt.",
+          "Halver cherrytomatene og stek raskt i samme panne til skinnet sprekker (~1 min). Krydre med flaksalt og sett til side.",
+          "Smuldre tofuen med fingrene i en bolle til konsistensen ligner kornete eggerøre. Bland inn kala namak, kurkuma og 1 ts tamari.",
+          "Smelt vegansk smør i pannen på middels varme. Tilsett tofu-blandingen og stek 3–4 min, rør jevnlig med spatel. Rør inn cashewfløten det siste minuttet for silkemyk konsistens.",
+          "Rist surdeigsbrødet og smør tynt med vegansk smør.",
+          "Anrett tofu-eggerøren på brødet, tempeh-bacon ved siden, cherrytomater over. Topp raust med gressløk, flaksalt og grov pepper."
+        ]
+      },
+      {
+        "id": "f2",
+        "category": "frokost",
+        "name": "Smashed kikerter på surdeig med avokado",
+        "subtitle": "Med tahini, sitron, fersk koriander og smørstekte tomater",
+        "time": "15 min",
+        "macros": { "kcal": 560, "protein": 22, "karb": 60, "fett": 24 },
+        "ingredients": [
+          { "a": "≈120 g", "i": "kikerter, avrent (¾ liten boks)", "n": "kikerter", "v": 120, "u": "g" },
+          { "a": "1 skive", "i": "surdeigsbrød (~60 g)", "n": "surdeigsbrød", "v": 60, "u": "g" },
+          { "a": "½ liten", "i": "avokado (~50 g)", "n": "avokado", "v": 50, "u": "g" },
+          { "a": "1 neve", "i": "cherrytomater (~80 g)", "n": "cherrytomater", "v": 80, "u": "g" },
+          { "a": "2 ts", "i": "tahini", "n": "tahini", "v": 10, "u": "g" },
+          { "a": "1 fedd", "i": "hvitløk (revet)", "n": "hvitløk", "v": 1, "u": "fedd" },
+          { "a": "½", "i": "sitron", "n": "sitron", "v": 0.5, "u": "stk" },
+          { "a": "1 ts", "i": "olivenolje (extra virgin)" },
+          { "a": "", "i": "fersk koriander, chiliflak, flaksalt og grov pepper" }
+        ],
+        "method": [
+          "Smuldre kikerter grovt med en gaffel i en bolle – litt tekstur er bra. Rør inn tahini, raspet hvitløk, en god skvett sitronsaft, flaksalt og pepper. Smak til – den skal være kremet men fortsatt ha biter.",
+          "Halver cherrytomatene og vend i en dråpe olivenolje med flaksalt.",
+          "Mos avokado i en separat bolle med litt sitronsaft og en klype flaksalt.",
+          "Rist surdeigsbrødet knasende. Smør raust med avokado-mos.",
+          "Topp brødet med kikertmosen og legg cherrytomatene over.",
+          "Dryss med fersk koriander, chiliflak og flaksalt. Avslutt med en skvett sitron og noen dråper olivenolje."
+        ]
+      },
+      {
+        "id": "f3",
+        "category": "frokost",
+        "name": "Havregrøt med banan, peanøttsmør og bær",
+        "subtitle": "Kremet havregrøt på soyadrikk med kanel og friske bær",
+        "time": "10 min",
+        "macros": { "kcal": 540, "protein": 22, "karb": 70, "fett": 18 },
+        "ingredients": [
+          { "a": "≈60 g", "i": "havregryn (rolled oats)", "n": "havregryn", "v": 60, "u": "g" },
+          { "a": "2½ dl", "i": "soyadrikk, naturell (~250 g)", "n": "soyadrikk", "v": 250, "u": "g" },
+          { "a": "1 medium", "i": "banan, skivet (~110 g)", "n": "banan", "v": 110, "u": "g" },
+          { "a": "1 ss", "i": "peanøttsmør (naturell)", "n": "peanøttsmør", "v": 16, "u": "g" },
+          { "a": "1 neve", "i": "blåbær eller bringebær (~50 g)", "n": "blåbær", "v": 50, "u": "g" },
+          { "a": "1 ts", "i": "lønnesirup" },
+          { "a": "", "i": "kanel, klype salt" }
+        ],
+        "method": [
+          "Ha havregryn, soyadrikk og en klype salt i en kjele. Kok opp under omrøring og la putre 4–5 min til grøten er kremet og havren mør.",
+          "Rør inn lønnesirup og en raus klype kanel mot slutten.",
+          "Hell grøten i en dyp bolle. Legg banan-skiver og bær over.",
+          "Topp med en klatt peanøttsmør i midten – la varmen smelte den lett. Dryss med ekstra kanel."
+        ]
+      },
+      {
+        "id": "f4",
+        "category": "frokost",
+        "name": "Tofu-shakshuka med kikerter",
+        "subtitle": "Krydret tomatsaus med kikerter og kremet tofu i stedet for egg",
+        "time": "25 min",
+        "macros": { "kcal": 570, "protein": 28, "karb": 58, "fett": 22 },
+        "ingredients": [
+          { "a": "≈100 g", "i": "extra firm tofu, smuldret", "n": "tofu", "v": 100, "u": "g" },
+          { "a": "≈120 g", "i": "kikerter, avrent (¾ liten boks)", "n": "kikerter", "v": 120, "u": "g" },
+          { "a": "1 boks", "i": "hakkede tomater (~400 g)", "n": "hakkede tomater", "v": 400, "u": "g" },
+          { "a": "1 liten", "i": "løk, finhakket (~80 g)", "n": "løk", "v": 80, "u": "g" },
+          { "a": "½", "i": "rød paprika, i strimler (~80 g)", "n": "rød paprika", "v": 80, "u": "g" },
+          { "a": "2 fedd", "i": "hvitløk", "n": "hvitløk", "v": 2, "u": "fedd" },
+          { "a": "1 skive", "i": "surdeigsbrød (~50 g)", "n": "surdeigsbrød", "v": 50, "u": "g" },
+          { "a": "1 ss", "i": "olivenolje (extra virgin)" },
+          { "a": "1 ts", "i": "spisskummen" },
+          { "a": "1 ts", "i": "røkt paprika" },
+          { "a": "½ ts", "i": "kala namak (svart salt)" },
+          { "a": "", "i": "chiliflak, fersk persille, flaksalt og grov pepper" }
+        ],
+        "method": [
+          "Varm olivenolje i en stor stekepanne. Sauté finhakket løk og paprika i 5–6 min til myk. Tilsett finhakket hvitløk, spisskummen, røkt paprika og chiliflak. Stek 1 min til.",
+          "Hell i hakkede tomater. La putre 8–10 min til sausen tykner. Smak til med flaksalt og pepper.",
+          "Rør inn kikertene og la få med seg varmen i 2 min.",
+          "Smuldre tofuen og bland den med kala namak. Lag tre groper i tomatsausen og fordel tofuen i dem – la dem ligge som 'egg' og varmes gjennom i 2–3 min.",
+          "Rist surdeigsbrødet.",
+          "Dryss raust med fersk persille og chiliflak. Server rett fra pannen med ristet surdeig til oppsuging."
+        ]
+      },
+      {
+        "id": "f5",
+        "category": "frokost",
+        "name": "Sojayoghurt-parfait med granola og bringebær",
+        "subtitle": "Proteinrik plantebasert yoghurt med hjemmelaget havregranola og friske bær",
+        "time": "5 min (granola: forhåndsstekt)",
+        "macros": { "kcal": 540, "protein": 22, "karb": 68, "fett": 20 },
+        "ingredients": [
+          { "a": "≈200 g", "i": "sojayoghurt, naturell (eller gresk type)", "n": "sojayoghurt", "v": 200, "u": "g" },
+          { "a": "≈40 g", "i": "granola (havre, mandler, lønnesirup)", "n": "granola", "v": 40, "u": "g" },
+          { "a": "1 neve", "i": "bringebær (~60 g)", "n": "bringebær", "v": 60, "u": "g" },
+          { "a": "1 ss", "i": "mandler, grovhakket (~10 g)", "n": "mandler", "v": 10, "u": "g" },
+          { "a": "1 ts", "i": "lønnesirup" },
+          { "a": "", "i": "kanel" }
+        ],
+        "method": [
+          "Hjemmelaget granola (lag på forhånd): Bland 100 g havregryn, 30 g hakkede mandler, 1 ss lønnesirup og 1 ss olivenolje. Spre på et bakepapir og stek ved 160°C i 15–18 min til gyllent. Avkjøl. Holder i en uke.",
+          "I et glass eller en bolle: skje halvparten av sojayoghurten i bunnen.",
+          "Fordel halvparten av bringebærene og granolaen over.",
+          "Legg på et nytt lag yoghurt, deretter resten av bær og granola.",
+          "Topp med grovhakkede mandler, en skvett lønnesirup og et lett dryss kanel."
+        ]
+      },
+      {
+        "id": "f6",
+        "category": "frokost",
+        "name": "Frokostburrito med svarte bønner og avokado",
+        "subtitle": "Krydret tofu-eggerøre og sorte bønner i varm tortilla med salsa og koriander",
+        "time": "20 min",
+        "macros": { "kcal": 590, "protein": 26, "karb": 68, "fett": 22 },
+        "ingredients": [
+          { "a": "≈100 g", "i": "extra firm tofu, smuldret", "n": "tofu", "v": 100, "u": "g" },
+          { "a": "≈120 g", "i": "sorte bønner, avrent (¾ liten boks)", "n": "sorte bønner", "v": 120, "u": "g" },
+          { "a": "1 stor", "i": "hvetetortilla (~60 g)", "n": "tortilla", "v": 60, "u": "g" },
+          { "a": "½ liten", "i": "avokado (~60 g)", "n": "avokado", "v": 60, "u": "g" },
+          { "a": "1 ss", "i": "salsa (mild eller sterk)", "n": "salsa", "v": 30, "u": "g" },
+          { "a": "1 ts", "i": "olivenolje" },
+          { "a": "1 fedd", "i": "hvitløk (revet)", "n": "hvitløk", "v": 1, "u": "fedd" },
+          { "a": "½ ts", "i": "kala namak" },
+          { "a": "½ ts", "i": "spisskummen" },
+          { "a": "½ ts", "i": "røkt paprika" },
+          { "a": "", "i": "fersk koriander, lime, flaksalt" }
+        ],
+        "method": [
+          "Varm de sorte bønnene i en liten kjele med raspet hvitløk, spisskummen og en klype salt. Mos lett med gaffel mot slutten for kremet konsistens.",
+          "Varm olivenolje i en panne. Stek smuldret tofu i 3–4 min. Krydre med kala namak, røkt paprika og en klype salt.",
+          "Varm tortillaen i en tørr panne 30 sek per side til mykt.",
+          "Skje bønner først, deretter tofu, deretter avokado-skiver på en stripe i midten av tortillaen.",
+          "Topp med salsa, fersk koriander og en skvett lime.",
+          "Brett bunnen oppover, så sidene inn, og rull stramt. Skjær på skrå for å vise lagene."
+        ]
+      },
+      {
+        "id": "f7",
+        "category": "frokost",
+        "name": "Banan-pannekaker med peanøttsmør og blåbær",
+        "subtitle": "Fluffy pannekaker bakt på havremel og mosed banan",
+        "time": "20 min",
+        "macros": { "kcal": 570, "protein": 18, "karb": 78, "fett": 22 },
+        "ingredients": [
+          { "a": "≈60 g", "i": "havremel (kjøpt eller blendet havregryn)", "n": "havremel", "v": 60, "u": "g" },
+          { "a": "1 medium", "i": "moden banan, mosed (~110 g)", "n": "banan", "v": 110, "u": "g" },
+          { "a": "1½ dl", "i": "soyadrikk eller havredrikk (~150 g)", "n": "soyadrikk", "v": 150, "u": "g" },
+          { "a": "1 ss", "i": "peanøttsmør", "n": "peanøttsmør", "v": 16, "u": "g" },
+          { "a": "1 neve", "i": "blåbær (~50 g)", "n": "blåbær", "v": 50, "u": "g" },
+          { "a": "1 ts", "i": "bakepulver" },
+          { "a": "1 ts", "i": "vegansk smør (steking)", "n": "vegansk smør", "v": 5, "u": "g" },
+          { "a": "1 ts", "i": "lønnesirup" },
+          { "a": "", "i": "kanel, klype salt" }
+        ],
+        "method": [
+          "Mos bananen godt i en bolle. Pisk inn soyadrikk til glatt.",
+          "Tilsett havremel, bakepulver, en klype salt og en raus klype kanel. Rør til en røre uten klumper. La hvile 5 min mens pannen varmes.",
+          "Smelt litt vegansk smør i en panne på middels varme. Hell i en spiseskje med røre per pannekake – det blir 4–5 små.",
+          "Stek 2 min på første side til bobler bryter overflaten, snu og stek 1 min til.",
+          "Stable pannekakene på en tallerken. Topp med en klatt peanøttsmør (la varmen smelte den lett), blåbær og en skvett lønnesirup."
+        ]
+      },
+      {
+        "id": "f8",
+        "category": "frokost",
+        "name": "Krydret kikertgrøt (besan chilla)",
+        "subtitle": "Indisk-inspirert pannekake-omelett av kikertmel med tomat og koriander",
+        "time": "15 min",
+        "macros": { "kcal": 530, "protein": 24, "karb": 62, "fett": 18 },
+        "ingredients": [
+          { "a": "≈70 g", "i": "kikertmel (besan)", "n": "kikertmel", "v": 70, "u": "g" },
+          { "a": "1½ dl", "i": "vann (~150 g)" },
+          { "a": "½", "i": "tomat, finhakket (~60 g)", "n": "tomat", "v": 60, "u": "g" },
+          { "a": "¼", "i": "rødløk, finhakket (~25 g)", "n": "rødløk", "v": 25, "u": "g" },
+          { "a": "1 fedd", "i": "hvitløk (revet)", "n": "hvitløk", "v": 1, "u": "fedd" },
+          { "a": "1 ts", "i": "fersk ingefær (revet)" },
+          { "a": "1 skive", "i": "surdeigsbrød eller flatbrød (~50 g)", "n": "surdeigsbrød", "v": 50, "u": "g" },
+          { "a": "2 ts", "i": "olivenolje (steking)" },
+          { "a": "½ ts", "i": "kurkuma" },
+          { "a": "½ ts", "i": "spisskummen, malt" },
+          { "a": "¼ ts", "i": "chiliflak" },
+          { "a": "1 klatt", "i": "sojayoghurt, naturell (~40 g)", "n": "sojayoghurt", "v": 40, "u": "g" },
+          { "a": "", "i": "fersk koriander, flaksalt" }
+        ],
+        "method": [
+          "Pisk sammen kikertmel, vann, kurkuma, spisskummen, chiliflak og en god klype salt til en glatt røre. La hvile 5 min.",
+          "Rør inn finhakket tomat, rødløk, hvitløk og ingefær.",
+          "Varm 1 ts olivenolje i en panne på middels varme. Hell halvparten av røren i pannen og spre til en pannekake. Stek 2–3 min til kantene tørker, snu og stek 1–2 min på andre siden til gyldenbrun.",
+          "Gjenta med resten av røren og oljen.",
+          "Rist brødet eller varm flatbrød ved siden.",
+          "Server med en klatt sojayoghurt og raust fersk koriander."
+        ]
+      },
+      {
+        "id": "f9",
+        "category": "frokost",
+        "name": "Smørbrød med vegansk kremost, røkt tofu og rødløk",
+        "subtitle": "Skandinavisk inspirert med dill, kapers og sitron – som røkelaks-smørbrød",
+        "time": "10 min",
+        "macros": { "kcal": 550, "protein": 24, "karb": 56, "fett": 24 },
+        "ingredients": [
+          { "a": "1 stor skive", "i": "surdeigsbrød (~70 g)", "n": "surdeigsbrød", "v": 70, "u": "g" },
+          { "a": "≈50 g", "i": "vegansk kremost, naturell", "n": "vegansk kremost", "v": 50, "u": "g" },
+          { "a": "≈80 g", "i": "røkt tofu, i tynne skiver", "n": "røkt tofu", "v": 80, "u": "g" },
+          { "a": "≈25 g", "i": "rødløk, tynt skivet", "n": "rødløk", "v": 25, "u": "g" },
+          { "a": "1 ts", "i": "kapers (~5 g)", "n": "kapers", "v": 5, "u": "g" },
+          { "a": "½", "i": "sitron", "n": "sitron", "v": 0.5, "u": "stk" },
+          { "a": "", "i": "fersk dill, flaksalt og grov pepper" }
+        ],
+        "method": [
+          "Skiv rødløken tynt og legg i kaldt vann i 5 min for å mildne smaken. Klem ut vannet.",
+          "Rist surdeigsbrødet til knasende.",
+          "Bred vegansk kremost generøst over brødet.",
+          "Legg røkt tofu i myke folder oppå kremosten.",
+          "Topp med rødløk, kapers og raust fersk dill.",
+          "Avslutt med en skvett sitronsaft, flaksalt og grov pepper."
+        ]
+      },
+      {
+        "id": "f10",
+        "category": "frokost",
+        "name": "Sjokolade-overnatts-havre med banan og kakaonibs",
+        "subtitle": "Lages kvelden før – null arbeid om morgenen",
+        "time": "5 min (+ overnatting)",
+        "macros": { "kcal": 560, "protein": 22, "karb": 76, "fett": 18 },
+        "ingredients": [
+          { "a": "≈60 g", "i": "havregryn", "n": "havregryn", "v": 60, "u": "g" },
+          { "a": "2 dl", "i": "soyadrikk (~200 g)", "n": "soyadrikk", "v": 200, "u": "g" },
+          { "a": "1 ss", "i": "chiafrø", "n": "chiafrø", "v": 12, "u": "g" },
+          { "a": "1 ss", "i": "kakao (usøtet)", "n": "kakao", "v": 7, "u": "g" },
+          { "a": "1 medium", "i": "banan, skivet (~110 g)", "n": "banan", "v": 110, "u": "g" },
+          { "a": "1 ss", "i": "kakaonibs (~10 g)", "n": "kakaonibs", "v": 10, "u": "g" },
+          { "a": "1 ss", "i": "peanøttsmør", "n": "peanøttsmør", "v": 16, "u": "g" },
+          { "a": "1 ts", "i": "lønnesirup" },
+          { "a": "", "i": "klype salt" }
+        ],
+        "method": [
+          "Kveld før: bland havregryn, soyadrikk, chiafrø, kakao, lønnesirup og en klype salt i et glass eller en bolle med lokk. Rør godt.",
+          "Sett i kjøleskap over natten – minimum 4 timer.",
+          "Om morgenen: rør gjennom (det har blitt tykt og puddinglignende). Tilsett en skvett ekstra soyadrikk hvis det er for fast.",
+          "Topp med banan-skiver, kakaonibs og en klatt peanøttsmør i midten."
+        ]
+      },
+      {
+        "id": "f11",
+        "category": "frokost",
+        "name": "Vegansk bacon-og-egg-frokost",
+        "subtitle": "Klassisk fullfrokost med vegansk bacon, eggerøre og smørstekte tomater",
+        "time": "15 min",
+        "macros": { "kcal": 560, "protein": 30, "karb": 50, "fett": 24 },
+        "ingredients": [
+          { "a": "≈50 g", "i": "vegansk bacon (3 skiver)", "n": "vegansk bacon", "v": 50, "u": "g" },
+          { "a": "≈120 g", "i": "flytende eggerstatning", "n": "flytende eggerstatning", "v": 120, "u": "g" },
+          { "a": "1 skive", "i": "surdeigsbrød (~60 g)", "n": "surdeigsbrød", "v": 60, "u": "g" },
+          { "a": "1 neve", "i": "cherrytomater (~100 g)", "n": "cherrytomater", "v": 100, "u": "g" },
+          { "a": "1 tommel", "i": "vegansk smør", "n": "vegansk smør", "v": 12, "u": "g" },
+          { "a": "", "i": "fersk gressløk, flaksalt og grov pepper" }
+        ],
+        "method": [
+          "Stek vegansk bacon i en tørr panne på middels høy varme til sprøtt og karamellisert (~2 min per side). Legg på et fat og hold varmt.",
+          "Halver cherrytomatene og stek raskt i samme panne (med restene av bacon-fettet) til skinnet sprekker. Krydre med flaksalt.",
+          "Smelt vegansk smør i pannen på middels lav varme. Hell i den flytende eggerstatningen og rør med spatel til den får en silkemyk, eggerøre-aktig konsistens (~2–3 min). Ikke ha varmen for høy – det blir gummiaktig.",
+          "Rist surdeigsbrødet.",
+          "Anrett 'eggerøren' på tallerken med bacon og tomater ved siden, og brødet ved siden. Topp med raust gressløk, flaksalt og grov pepper."
+        ]
+      },
+      {
+        "id": "f12",
+        "category": "frokost",
+        "name": "Høyprotein sojayoghurt-bowl med granola",
+        "subtitle": "Tykk høyprotein-yoghurt med havregranola, bær og peanøttsmør",
+        "time": "5 min",
+        "macros": { "kcal": 550, "protein": 32, "karb": 60, "fett": 20 },
+        "ingredients": [
+          { "a": "≈200 g", "i": "plantebasert høyprotein-yoghurt", "n": "høyprotein-yoghurt", "v": 200, "u": "g" },
+          { "a": "≈40 g", "i": "granola (havre, mandler)", "n": "granola", "v": 40, "u": "g" },
+          { "a": "1 neve", "i": "bringebær eller blåbær (~60 g)", "n": "bringebær", "v": 60, "u": "g" },
+          { "a": "1 ss", "i": "peanøttsmør", "n": "peanøttsmør", "v": 16, "u": "g" },
+          { "a": "1 ts", "i": "lønnesirup" },
+          { "a": "", "i": "kanel" }
+        ],
+        "method": [
+          "Skje høyprotein-yoghurten i en dyp bolle og lag en grop i midten.",
+          "Fordel granola rundt kanten og bær i midten.",
+          "Topp med en klatt peanøttsmør i gropen.",
+          "Avslutt med en skvett lønnesirup og et dryss kanel."
+        ]
+      },
+      {
+        "id": "f13",
+        "category": "frokost",
+        "name": "Frokostburrito med vegansk farse",
+        "subtitle": "Krydret farse, ovnsbakte søtpotet og avokado i varm tortilla",
+        "time": "25 min",
+        "macros": { "kcal": 600, "protein": 28, "karb": 64, "fett": 24 },
+        "ingredients": [
+          { "a": "≈120 g", "i": "vegansk farse (smuldret)", "n": "vegansk farse", "v": 120, "u": "g" },
+          { "a": "1 stor", "i": "hvetetortilla (~60 g)", "n": "tortilla", "v": 60, "u": "g" },
+          { "a": "≈100 g", "i": "søtpotet, i terninger", "n": "søtpotet", "v": 100, "u": "g" },
+          { "a": "½ liten", "i": "avokado (~50 g)", "n": "avokado", "v": 50, "u": "g" },
+          { "a": "1 ss", "i": "plantebasert crème fraîche", "n": "plantebasert crème fraîche", "v": 15, "u": "g" },
+          { "a": "1 ss", "i": "salsa", "n": "salsa", "v": 30, "u": "g" },
+          { "a": "1 fedd", "i": "hvitløk (revet)", "n": "hvitløk", "v": 1, "u": "fedd" },
+          { "a": "2 ts", "i": "olivenolje" },
+          { "a": "1 ts", "i": "spisskummen" },
+          { "a": "1 ts", "i": "røkt paprika" },
+          { "a": "½ ts", "i": "chiliflak" },
+          { "a": "", "i": "fersk koriander, lime, flaksalt" }
+        ],
+        "method": [
+          "Forvarm ovn til 220°C. Vend søtpotet-terningene i 1 ts olivenolje, flaksalt og en klype røkt paprika. Stek på et stekebrett i 18–20 min til myke og karamelliserte.",
+          "Mens søtpotetene steker: varm resten av oljen i en panne på middels høy varme. Stek vegansk farse i 5–6 min til godt brunet og smuldrete. Tilsett raspet hvitløk, spisskummen, røkt paprika og chiliflak. Stek 1 min til. Smak til med salt.",
+          "Varm tortillaen i en tørr panne 30 sek per side.",
+          "Legg farse i en stripe i midten, deretter søtpotet, avokado-skiver, salsa og en klatt plantebasert crème fraîche.",
+          "Topp med fersk koriander og en skvett lime.",
+          "Brett bunnen oppover, så sidene inn, og rull stramt. Skjær på skrå."
+        ]
+      },
+      {
+        "id": "f14",
+        "category": "frokost",
+        "name": "Bananpannekaker med peanøttsmør og gresk yoghurt",
+        "subtitle": "Som klassisk frokost-pannekake, men med plantebasert gresk yoghurt på toppen",
+        "time": "20 min",
+        "macros": { "kcal": 560, "protein": 22, "karb": 72, "fett": 20 },
+        "ingredients": [
+          { "a": "≈60 g", "i": "havremel", "n": "havremel", "v": 60, "u": "g" },
+          { "a": "1 medium", "i": "moden banan, mosed (~110 g)", "n": "banan", "v": 110, "u": "g" },
+          { "a": "1½ dl", "i": "soyadrikk (~150 g)", "n": "soyadrikk", "v": 150, "u": "g" },
+          { "a": "≈80 g", "i": "plantebasert gresk yoghurt", "n": "plantebasert gresk yoghurt", "v": 80, "u": "g" },
+          { "a": "1 ss", "i": "peanøttsmør", "n": "peanøttsmør", "v": 16, "u": "g" },
+          { "a": "1 neve", "i": "bringebær (~50 g)", "n": "bringebær", "v": 50, "u": "g" },
+          { "a": "1 ts", "i": "bakepulver" },
+          { "a": "1 ts", "i": "vegansk smør (steking)", "n": "vegansk smør", "v": 5, "u": "g" },
+          { "a": "1 ts", "i": "lønnesirup" },
+          { "a": "", "i": "kanel, klype salt" }
+        ],
+        "method": [
+          "Mos bananen i en bolle, pisk inn soyadrikk til glatt.",
+          "Tilsett havremel, bakepulver, kanel og en klype salt. Rør til en røre uten klumper. La hvile 5 min.",
+          "Smelt vegansk smør i en panne på middels varme. Stek 4–5 små pannekaker, 2 min på første side til bobler bryter overflaten, snu og stek 1 min til.",
+          "Stable pannekakene på en tallerken.",
+          "Topp med en sjenerøs klatt plantebasert gresk yoghurt i midten, så peanøttsmør, så bringebær.",
+          "Avslutt med en skvett lønnesirup og et dryss kanel."
+        ]
+      },
+      {
+        "id": "f15",
+        "category": "frokost",
+        "name": "Grøtbolle med havredrikk og mandelsmør",
+        "subtitle": "Ekstra kremet havregrøt på barista-havredrikk med bær og rist mandel",
+        "time": "10 min",
+        "macros": { "kcal": 540, "protein": 16, "karb": 72, "fett": 20 },
+        "ingredients": [
+          { "a": "≈60 g", "i": "havregryn", "n": "havregryn", "v": 60, "u": "g" },
+          { "a": "2½ dl", "i": "havredrikk, barista (~250 g)", "n": "havredrikk barista", "v": 250, "u": "g" },
+          { "a": "1 ss", "i": "mandelsmør", "n": "mandelsmør", "v": 16, "u": "g" },
+          { "a": "1 neve", "i": "blåbær eller bringebær (~60 g)", "n": "blåbær", "v": 60, "u": "g" },
+          { "a": "1 ss", "i": "mandler, ristede og grovhakkede (~10 g)", "n": "mandler", "v": 10, "u": "g" },
+          { "a": "1 ts", "i": "lønnesirup" },
+          { "a": "", "i": "kanel, klype salt" }
+        ],
+        "method": [
+          "Tørrist mandlene i en tørr panne på middels varme i 2–3 min til de dufter. Avkjøl og hakk grovt.",
+          "Ha havregryn, barista-havredrikk og en klype salt i en kjele. Kok opp og la putre 4–5 min til ekstra kremet (barista-versjonen gir merkbart kremere konsistens enn vanlig havredrikk).",
+          "Rør inn lønnesirup og en raus klype kanel mot slutten.",
+          "Hell grøten i en dyp bolle. Topp med en klatt mandelsmør, bær og hakkede ristede mandler.",
+          "Avslutt med et lett dryss kanel."
+        ]
+      }
+    ],
+    "lunsj": [
+      {
+        "id": "l1",
+        "category": "lunsj",
+        "name": "Buddha bowl med tempeh, quinoa og tahini-dressing",
+        "subtitle": "Quinoa-base med ovnsbakt søtpotet, stekt tempeh, brokkoli og syltet rødløk",
+        "time": "30 min",
+        "macros": { "kcal": 710, "protein": 36, "karb": 88, "fett": 22 },
+        "ingredients": [
+          { "section": "Quinoa-base" },
+          { "a": "≈60 g", "i": "quinoa (tørr)", "n": "quinoa", "v": 60, "u": "g" },
+          { "section": "Tempeh" },
+          { "a": "≈100 g", "i": "tempeh, i terninger", "n": "tempeh", "v": 100, "u": "g" },
+          { "a": "1 ss", "i": "tamari" },
+          { "a": "1 ts", "i": "lønnesirup" },
+          { "a": "1 ts", "i": "olivenolje (steking)" },
+          { "section": "Ovnsbakte grønnsaker" },
+          { "a": "≈150 g", "i": "søtpotet, i terninger", "n": "søtpotet", "v": 150, "u": "g" },
+          { "a": "≈120 g", "i": "brokkoli, i buketter", "n": "brokkoli", "v": 120, "u": "g" },
+          { "a": "1 ts", "i": "olivenolje" },
+          { "section": "Bowl" },
+          { "a": "½ liten", "i": "avokado (~60 g), i skiver", "n": "avokado", "v": 60, "u": "g" },
+          { "a": "≈30 g", "i": "rødløk, tynt skivet", "n": "rødløk", "v": 30, "u": "g" },
+          { "a": "1 ss", "i": "eplecidereddik" },
+          { "section": "Tahini-sitron-dressing" },
+          { "a": "1 ss", "i": "tahini", "n": "tahini", "v": 15, "u": "g" },
+          { "a": "½", "i": "sitron (saft)", "n": "sitron", "v": 0.5, "u": "stk" },
+          { "a": "1 ts", "i": "lønnesirup" },
+          { "a": "1 fedd", "i": "hvitløk (revet)", "n": "hvitløk", "v": 1, "u": "fedd" },
+          { "a": "2 ss", "i": "vann" },
+          { "section": "Topping" },
+          { "a": "1 ts", "i": "sesamfrø", "n": "sesamfrø", "v": 5, "u": "g" },
+          { "a": "", "i": "fersk persille, flaksalt og grov pepper" }
+        ],
+        "method": [
+          "Forvarm ovn til 220°C.",
+          "Skiv rødløken tynt, legg i en liten bolle med eplecidereddik og en klype salt. La syltes mens du jobber.",
+          "Vend søtpotet- og brokkoli-bukettene i olivenolje, salt og pepper på et stekebrett. Stek 18–20 min til myke og karamelliserte.",
+          "Kok quinoa etter pakkens anvisning (~15 min). Hold varm.",
+          "Marinér tempeh-terningene i tamari og lønnesirup i 5 min. Stek i olivenolje på middels høy varme til gyllent og sprøtt på alle sider (~5 min).",
+          "Pisk tahini-dressing: tahini, sitronsaft, lønnesirup, revet hvitløk, vann og en klype salt. Rør glatt – tilsett mer vann om for tykt.",
+          "Tørrist sesamfrøene i en tørr panne i 1 min.",
+          "Anrett: quinoa i bunnen av en dyp bolle. Plasser tempeh, søtpotet, brokkoli, avokado og syltet rødløk i adskilte hauger. Skje tahini-dressing generøst over.",
+          "Dryss med sesamfrø, fersk persille, flaksalt og grov pepper."
+        ]
+      },
+      {
+        "id": "l2",
+        "category": "lunsj",
+        "name": "Kikertsalat-sandwich (mock-tunfisk)",
+        "subtitle": "Mosed kikerter med vegansk majones, dijon og kapers på ristet surdeig",
+        "time": "10 min",
+        "macros": { "kcal": 680, "protein": 30, "karb": 86, "fett": 22 },
+        "ingredients": [
+          { "a": "≈200 g", "i": "kikerter, avrent (1 boks)", "n": "kikerter", "v": 200, "u": "g" },
+          { "a": "2 store skiver", "i": "surdeigsbrød (~140 g)", "n": "surdeigsbrød", "v": 140, "u": "g" },
+          { "a": "2 ss", "i": "vegansk majones", "n": "vegansk majones", "v": 30, "u": "g" },
+          { "a": "1 ts", "i": "dijon-sennep" },
+          { "a": "1 ts", "i": "kapers, finhakket (~5 g)", "n": "kapers", "v": 5, "u": "g" },
+          { "a": "1 stilk", "i": "stangselleri, finhakket (~30 g)", "n": "stangselleri", "v": 30, "u": "g" },
+          { "a": "≈20 g", "i": "rødløk, finhakket", "n": "rødløk", "v": 20, "u": "g" },
+          { "a": "1 neve", "i": "romanosalat (~30 g)", "n": "romanosalat", "v": 30, "u": "g" },
+          { "a": "½", "i": "tomat, i skiver (~60 g)", "n": "tomat", "v": 60, "u": "g" },
+          { "a": "½", "i": "sitron", "n": "sitron", "v": 0.5, "u": "stk" },
+          { "a": "", "i": "fersk dill, flaksalt og grov pepper" }
+        ],
+        "method": [
+          "Smuldre kikerter grovt med en gaffel i en bolle – ikke til puré, behold tekstur.",
+          "Rør inn vegansk majones, dijon, kapers, finhakket selleri og rødløk. Smak til med en skvett sitronsaft, salt og pepper.",
+          "Rør inn finhakket dill mot slutten.",
+          "Rist begge brødskivene til knasende.",
+          "Bygg sandwichen: romanosalat på den nederste skiven, kikertsalaten generøst over, tomatskiver, deretter den øverste skiven.",
+          "Press lett ned og skjær diagonalt."
+        ]
+      },
+      {
+        "id": "l3",
+        "category": "lunsj",
+        "name": "Linse-bolognese med vegansk farse og pasta",
+        "subtitle": "Italiensk klassiker med linser og farse for ekstra dybde",
+        "time": "30 min",
+        "macros": { "kcal": 720, "protein": 38, "karb": 92, "fett": 20 },
+        "ingredients": [
+          { "section": "Pasta" },
+          { "a": "≈80 g", "i": "spaghetti (tørr)", "n": "spaghetti", "v": 80, "u": "g" },
+          { "section": "Bolognese" },
+          { "a": "≈60 g", "i": "røde linser (tørre)", "n": "røde linser", "v": 60, "u": "g" },
+          { "a": "≈80 g", "i": "vegansk farse", "n": "vegansk farse", "v": 80, "u": "g" },
+          { "a": "1 liten", "i": "løk, finhakket (~80 g)", "n": "løk", "v": 80, "u": "g" },
+          { "a": "1 liten", "i": "gulrot, finhakket (~50 g)", "n": "gulrot", "v": 50, "u": "g" },
+          { "a": "1 stilk", "i": "stangselleri, finhakket (~30 g)", "n": "stangselleri", "v": 30, "u": "g" },
+          { "a": "2 fedd", "i": "hvitløk", "n": "hvitløk", "v": 2, "u": "fedd" },
+          { "a": "1 boks", "i": "hakkede tomater (~400 g)", "n": "hakkede tomater", "v": 400, "u": "g" },
+          { "a": "1 ss", "i": "tomatpuré", "n": "tomatpuré", "v": 15, "u": "g" },
+          { "a": "1 ts", "i": "olivenolje" },
+          { "a": "1 ts", "i": "tørket oregano" },
+          { "a": "1 ts", "i": "tørket basilikum" },
+          { "section": "Topping" },
+          { "a": "1 ss", "i": "vegansk parmesan, revet (~10 g)", "n": "vegansk parmesan", "v": 10, "u": "g" },
+          { "a": "", "i": "fersk basilikum, flaksalt og grov pepper" }
+        ],
+        "method": [
+          "Skyll de røde linsene i kaldt vann og la renne av.",
+          "Varm olivenolje i en stor gryte på middels varme. Sauté finhakket løk, gulrot og selleri i 6–7 min til mykt. Tilsett finhakket hvitløk og stek 1 min til.",
+          "Skyv grønnsakene til siden og brun vegansk farse i 4–5 min på høy varme – bryt opp i mindre biter med spatel.",
+          "Rør inn tomatpuré og stek 1 min.",
+          "Tilsett hakkede tomater, røde linser, oregano og basilikum. Fyll på med en halv koppe vann hvis det ser tørt ut. La putre under lokk i 18–20 min til linsene er møre og sausen tykk.",
+          "Mens sausen putrer: kok spaghetti etter pakkens anvisning i lett saltet vann (~9–10 min). Sil av og ta vare på litt pastavann.",
+          "Smak til bolognesen med salt og pepper. Tilsett en skvett pastavann om sausen virker for tykk.",
+          "Server pastaen på dype tallerkener med bolognese over. Topp med revet vegansk parmesan og fersk basilikum."
+        ]
+      },
+      {
+        "id": "l4",
+        "category": "lunsj",
+        "name": "Falafel-wrap med tzatziki og marinerte grønnsaker",
+        "subtitle": "Sprø falafel i flatbrød med vegansk tzatziki, syltet rødløk og hummus",
+        "time": "15 min",
+        "macros": { "kcal": 690, "protein": 26, "karb": 84, "fett": 26 },
+        "ingredients": [
+          { "a": "≈140 g", "i": "ferdig falafel (5–6 stk)", "n": "falafel", "v": 140, "u": "g" },
+          { "a": "1 stor", "i": "flatbrød eller tortilla (~70 g)", "n": "flatbrød", "v": 70, "u": "g" },
+          { "a": "3 ss", "i": "vegansk tzatziki (~50 g)", "n": "vegansk tzatziki", "v": 50, "u": "g" },
+          { "a": "2 ss", "i": "hummus (~40 g)", "n": "hummus", "v": 40, "u": "g" },
+          { "a": "≈30 g", "i": "rødløk, tynt skivet", "n": "rødløk", "v": 30, "u": "g" },
+          { "a": "≈60 g", "i": "agurk, i staver", "n": "agurk", "v": 60, "u": "g" },
+          { "a": "1 neve", "i": "romanosalat (~30 g)", "n": "romanosalat", "v": 30, "u": "g" },
+          { "a": "½", "i": "tomat, i skiver (~60 g)", "n": "tomat", "v": 60, "u": "g" },
+          { "a": "1 ss", "i": "hvitvinseddik (sylting)" },
+          { "a": "½", "i": "sitron", "n": "sitron", "v": 0.5, "u": "stk" },
+          { "a": "", "i": "fersk persille, flaksalt og grov pepper" }
+        ],
+        "method": [
+          "Skiv rødløken tynt og legg i en liten bolle med hvitvinseddik og en klype salt. La syltes i 10 min mens du jobber.",
+          "Varm falafel-ballene etter pakkens anvisning – enten i ovn (200°C i 8–10 min) eller stek i en panne med litt olje til varme og sprø.",
+          "Varm flatbrødet i en tørr panne 30 sek per side til mykt.",
+          "Bred hummus over flatbrødet, så vegansk tzatziki i en stripe i midten.",
+          "Legg romanosalat, tomatskiver og agurk-staver i en lang stripe.",
+          "Knus falaflene lett med håndflaten og legg dem oppå.",
+          "Topp med syltet rødløk og raust fersk persille. Skvett over sitron, krydre med flaksalt og pepper.",
+          "Brett bunnen oppover, så sidene inn, og rull stramt. Skjær diagonalt."
+        ]
+      },
+      {
+        "id": "l5",
+        "category": "lunsj",
+        "name": "Miso-ramen med marinert tofu og edamame",
+        "subtitle": "Kremet miso-buljong med ramen-nudler, soppdashi, tofu og nori",
+        "time": "20 min",
+        "macros": { "kcal": 700, "protein": 38, "karb": 92, "fett": 18 },
+        "ingredients": [
+          { "section": "Buljong" },
+          { "a": "≈5 dl", "i": "grønnsaksbuljong" },
+          { "a": "2 ss", "i": "hvit miso", "n": "miso", "v": 30, "u": "g" },
+          { "a": "1 ts", "i": "tamari" },
+          { "a": "1 ts", "i": "fersk ingefær (revet)" },
+          { "a": "1 fedd", "i": "hvitløk (revet)", "n": "hvitløk", "v": 1, "u": "fedd" },
+          { "a": "≈60 g", "i": "shiitake-sopp eller champignon, skivet", "n": "shiitake", "v": 60, "u": "g" },
+          { "section": "Nudler & tofu" },
+          { "a": "≈70 g", "i": "ramen-nudler (tørre)", "n": "ramen-nudler", "v": 70, "u": "g" },
+          { "a": "≈100 g", "i": "marinert tofu (ferdigstekt), i terninger", "n": "marinert tofu", "v": 100, "u": "g" },
+          { "section": "Topping" },
+          { "a": "≈80 g", "i": "edamame, ferdig kokte (frosne, tine)", "n": "edamame", "v": 80, "u": "g" },
+          { "a": "1", "i": "vårløk, tynt skivet", "n": "vårløk", "v": 1, "u": "stk" },
+          { "a": "1 ark", "i": "nori, klippet i strimler", "n": "nori", "v": 3, "u": "g" },
+          { "a": "1 ts", "i": "sesamfrø", "n": "sesamfrø", "v": 5, "u": "g" },
+          { "a": "1 ts", "i": "sesamolje" },
+          { "a": "", "i": "chiliflak" }
+        ],
+        "method": [
+          "Varm grønnsaksbuljong i en kjele. Tilsett skivet sopp, raspet ingefær og hvitløk. La putre 5 min.",
+          "Trekk kjelen av platen. Rør miso ut i en liten skål med litt av den varme buljongen til glatt, så rør tilbake i kjelen. (Miso skal ikke koke – det dreper smaken.) Smak til med tamari.",
+          "Kok ramen-nudlene etter pakkens anvisning (~3 min). Sil av.",
+          "Hell nudlene i en stor dyp bolle. Hell over den varme miso-buljongen.",
+          "Plasser marinert tofu, edamame og soppen som har trukket smak fra buljongen oppå nudlene.",
+          "Topp med vårløk, nori-strimler, sesamfrø, en skvett sesamolje og chiliflak etter smak."
+        ]
+      },
+      {
+        "id": "l6",
+        "category": "lunsj",
+        "name": "Vegansk skinkebaguette med dijon-aioli",
+        "subtitle": "Karamellisert rødløk, vegansk skinke og dijon-aioli på sprø baguette",
+        "time": "15 min",
+        "macros": { "kcal": 680, "protein": 24, "karb": 88, "fett": 24 },
+        "ingredients": [
+          { "a": "1 stor", "i": "baguette-stykke (~140 g)", "n": "baguette", "v": 140, "u": "g" },
+          { "a": "≈80 g", "i": "vegansk skinkepålegg", "n": "vegansk skinkepålegg", "v": 80, "u": "g" },
+          { "a": "1 stor", "i": "rødløk, tynt skivet (~80 g)", "n": "rødløk", "v": 80, "u": "g" },
+          { "a": "2 ss", "i": "vegansk aioli", "n": "vegansk aioli", "v": 30, "u": "g" },
+          { "a": "1 ts", "i": "dijon-sennep" },
+          { "a": "1 neve", "i": "rucola eller romanosalat (~25 g)", "n": "rucola", "v": 25, "u": "g" },
+          { "a": "1 tommel", "i": "vegansk smør", "n": "vegansk smør", "v": 10, "u": "g" },
+          { "a": "1 ts", "i": "lønnesirup (karamellisering)" },
+          { "a": "", "i": "flaksalt og grov pepper" }
+        ],
+        "method": [
+          "Smelt vegansk smør i en panne på middels lav varme. Tilsett rødløkskivene og en klype salt. Stek sakte i 12–15 min, rør innimellom, til løken er gyllen og søt. Rør inn lønnesirup mot slutten for karamellisert glans.",
+          "Bland vegansk aioli med dijon-sennep i en liten skål.",
+          "Skjær baguetten i to på langs.",
+          "Bred dijon-aioli generøst på begge sider.",
+          "Legg vegansk skinke i lag på nederste halvdel, så karamellisert rødløk over.",
+          "Topp med rucola, flaksalt og pepper. Legg på overdelen og press lett ned.",
+          "Skjær diagonalt for servering."
+        ]
+      },
+      {
+        "id": "l7",
+        "category": "lunsj",
+        "name": "Chana masala med basmatiris",
+        "subtitle": "Indisk klassiker – kikerter i krydret tomatsaus med ingefær og garam masala",
+        "time": "30 min",
+        "macros": { "kcal": 700, "protein": 26, "karb": 110, "fett": 18 },
+        "ingredients": [
+          { "section": "Chana masala" },
+          { "a": "≈200 g", "i": "kikerter, avrent (1 boks)", "n": "kikerter", "v": 200, "u": "g" },
+          { "a": "1 boks", "i": "hakkede tomater (~400 g)", "n": "hakkede tomater", "v": 400, "u": "g" },
+          { "a": "1 stor", "i": "løk, finhakket (~100 g)", "n": "løk", "v": 100, "u": "g" },
+          { "a": "3 fedd", "i": "hvitløk", "n": "hvitløk", "v": 3, "u": "fedd" },
+          { "a": "1 ss", "i": "fersk ingefær (revet)" },
+          { "a": "1 ss", "i": "olivenolje" },
+          { "a": "1 ts", "i": "garam masala" },
+          { "a": "1 ts", "i": "spisskummen, malt" },
+          { "a": "1 ts", "i": "korianderfrø, malt" },
+          { "a": "½ ts", "i": "kurkuma" },
+          { "a": "¼ ts", "i": "chiliflak" },
+          { "section": "Ris" },
+          { "a": "≈60 g", "i": "basmatiris (tørr)", "n": "basmatiris", "v": 60, "u": "g" },
+          { "section": "Topping" },
+          { "a": "1 klatt", "i": "sojayoghurt, naturell (~40 g)", "n": "sojayoghurt", "v": 40, "u": "g" },
+          { "a": "½", "i": "sitron", "n": "sitron", "v": 0.5, "u": "stk" },
+          { "a": "", "i": "fersk koriander, flaksalt" }
+        ],
+        "method": [
+          "Sett basmatirisen på koking i lett saltet vann etter pakkens anvisning.",
+          "Varm olivenolje i en gryte. Sauté finhakket løk i 6–7 min til myk og lett gyllen.",
+          "Tilsett raspet hvitløk og ingefær. Stek 1 min til.",
+          "Rør inn garam masala, spisskummen, korianderfrø, kurkuma og chiliflak. Stek 30 sek til krydderne dufter (vær rask – de brenner lett).",
+          "Hell på hakkede tomater og kikerter. La putre uten lokk i 12–15 min til sausen er tykk og smakene har gått sammen. Mos noen av kikertene mot kanten av gryta for kremet konsistens.",
+          "Smak til med flaksalt og en god skvett sitronsaft.",
+          "Server med basmatiris, en klatt sojayoghurt og raust fersk koriander."
+        ]
+      },
+      {
+        "id": "l8",
+        "category": "lunsj",
+        "name": "Soppstroganoff med plantebasert matfløte",
+        "subtitle": "Kremet sopprett med dijon, paprika og hvitløk – servert over pasta",
+        "time": "25 min",
+        "macros": { "kcal": 690, "protein": 22, "karb": 92, "fett": 22 },
+        "ingredients": [
+          { "section": "Pasta" },
+          { "a": "≈80 g", "i": "tagliatelle eller bredt pasta-bånd (tørr)", "n": "tagliatelle", "v": 80, "u": "g" },
+          { "section": "Stroganoff" },
+          { "a": "≈250 g", "i": "champignon, skivet", "n": "champignon", "v": 250, "u": "g" },
+          { "a": "1 liten", "i": "løk, finhakket (~80 g)", "n": "løk", "v": 80, "u": "g" },
+          { "a": "2 fedd", "i": "hvitløk", "n": "hvitløk", "v": 2, "u": "fedd" },
+          { "a": "1½ dl", "i": "plantebasert matfløte (~150 g)", "n": "plantebasert matfløte", "v": 150, "u": "g" },
+          { "a": "1 ts", "i": "dijon-sennep" },
+          { "a": "1 ts", "i": "røkt paprika" },
+          { "a": "1 ss", "i": "vegansk smør", "n": "vegansk smør", "v": 12, "u": "g" },
+          { "a": "1 ts", "i": "olivenolje" },
+          { "a": "1 ts", "i": "tamari" },
+          { "a": "1 ts", "i": "næringsgjær" },
+          { "a": "", "i": "fersk persille, flaksalt og grov pepper" }
+        ],
+        "method": [
+          "Kok pasta etter pakkens anvisning i lett saltet vann. Sil av og hold varm.",
+          "Mens pastaen koker: smelt vegansk smør med olivenolje i en stor panne på middels høy varme. Stek champignon i 6–8 min uten å røre for mye – de skal få gyllen farge. Krydre med salt mot slutten.",
+          "Skyv soppen til siden, tilsett finhakket løk og stek 3–4 min til myk. Tilsett raspet hvitløk og røkt paprika, stek 1 min til.",
+          "Skru ned varmen. Rør inn dijon, tamari og næringsgjær. Hell på plantebasert matfløte og la varmes gjennom 2 min – ikke kok kraftig, da kan fløten skille.",
+          "Smak til med salt og pepper.",
+          "Vend den varme pastaen inn i sausen. Server på dype tallerkener med raust fersk persille og grov pepper."
+        ]
+      },
+      {
+        "id": "l9",
+        "category": "lunsj",
+        "name": "Mexico-bowl med sorte bønner og lime-koriander-ris",
+        "subtitle": "Krydret sorte bønner, frisk lime-ris, mais og avokado med chipotle-yoghurt",
+        "time": "25 min",
+        "macros": { "kcal": 720, "protein": 28, "karb": 110, "fett": 22 },
+        "ingredients": [
+          { "section": "Lime-koriander-ris" },
+          { "a": "≈60 g", "i": "jasminris eller basmatiris (tørr)", "n": "jasminris", "v": 60, "u": "g" },
+          { "a": "1", "i": "lime (saft)", "n": "lime", "v": 1, "u": "stk" },
+          { "a": "1 liten neve", "i": "fersk koriander" },
+          { "section": "Krydrede sorte bønner" },
+          { "a": "≈200 g", "i": "sorte bønner, avrent (1 boks)", "n": "sorte bønner", "v": 200, "u": "g" },
+          { "a": "1 fedd", "i": "hvitløk (revet)", "n": "hvitløk", "v": 1, "u": "fedd" },
+          { "a": "1 ts", "i": "spisskummen" },
+          { "a": "1 ts", "i": "røkt paprika" },
+          { "a": "1 ts", "i": "olivenolje" },
+          { "section": "Bowl" },
+          { "a": "½ liten", "i": "avokado (~60 g), i skiver", "n": "avokado", "v": 60, "u": "g" },
+          { "a": "≈80 g", "i": "mais (boks eller frossen, tint)", "n": "mais", "v": 80, "u": "g" },
+          { "a": "½", "i": "rød paprika, i terninger (~80 g)", "n": "rød paprika", "v": 80, "u": "g" },
+          { "a": "≈30 g", "i": "rødløk, finhakket", "n": "rødløk", "v": 30, "u": "g" },
+          { "section": "Chipotle-yoghurt" },
+          { "a": "2 ss", "i": "sojayoghurt, naturell (~30 g)", "n": "sojayoghurt", "v": 30, "u": "g" },
+          { "a": "1 ts", "i": "chipotle-pasta eller røkt paprika" },
+          { "a": "½", "i": "lime (saft)", "n": "lime", "v": 0.5, "u": "stk" },
+          { "a": "", "i": "fersk koriander, flaksalt, chiliflak" }
+        ],
+        "method": [
+          "Kok jasminris etter pakkens anvisning. Mens den er varm: vend inn limesaft, finhakket koriander og en klype salt.",
+          "Varm olivenolje i en panne. Tilsett sorte bønner, raspet hvitløk, spisskummen og røkt paprika. Varm gjennom i 3–4 min, mos lett et par bønner mot kanten for kremet konsistens. Smak til med salt.",
+          "Bland chipotle-yoghurt: sojayoghurt, chipotle-pasta og limesaft i en liten skål.",
+          "Anrett: lime-ris i bunnen av en dyp bolle. Plasser sorte bønner, avokado-skiver, mais, paprika-terninger og finhakket rødløk i adskilte hauger.",
+          "Skje chipotle-yoghurt over bønnene.",
+          "Topp med fersk koriander, chiliflak og en limebåt på siden."
+        ]
+      },
+      {
+        "id": "l10",
+        "category": "lunsj",
+        "name": "Tomatsuppe med vegansk grilled cheese",
+        "subtitle": "Klassisk amerikansk komfort – kremet tomatsuppe og smeltet vegansk ost på surdeig",
+        "time": "25 min",
+        "macros": { "kcal": 710, "protein": 22, "karb": 78, "fett": 28 },
+        "ingredients": [
+          { "section": "Tomatsuppe" },
+          { "a": "1 boks", "i": "hakkede tomater (~400 g)", "n": "hakkede tomater", "v": 400, "u": "g" },
+          { "a": "1 liten", "i": "løk, finhakket (~80 g)", "n": "løk", "v": 80, "u": "g" },
+          { "a": "2 fedd", "i": "hvitløk", "n": "hvitløk", "v": 2, "u": "fedd" },
+          { "a": "1 dl", "i": "plantebasert matfløte (~100 g)", "n": "plantebasert matfløte", "v": 100, "u": "g" },
+          { "a": "2 dl", "i": "grønnsaksbuljong" },
+          { "a": "1 ss", "i": "olivenolje" },
+          { "a": "1 ss", "i": "tomatpuré", "n": "tomatpuré", "v": 15, "u": "g" },
+          { "a": "1 ts", "i": "lønnesirup" },
+          { "a": "1 ts", "i": "tørket basilikum" },
+          { "section": "Grilled cheese" },
+          { "a": "2 skiver", "i": "surdeigsbrød (~120 g)", "n": "surdeigsbrød", "v": 120, "u": "g" },
+          { "a": "≈40 g", "i": "vegansk skiveost (2–3 skiver)", "n": "vegansk skiveost", "v": 40, "u": "g" },
+          { "a": "1 ss", "i": "vegansk smør", "n": "vegansk smør", "v": 12, "u": "g" },
+          { "a": "", "i": "fersk basilikum, flaksalt og grov pepper" }
+        ],
+        "method": [
+          "Varm olivenolje i en gryte. Sauté finhakket løk i 5–6 min til myk. Tilsett finhakket hvitløk og stek 1 min til.",
+          "Rør inn tomatpuré og basilikum, stek 1 min.",
+          "Hell på hakkede tomater og grønnsaksbuljong. La putre i 10–12 min.",
+          "Mos suppen glatt med stavmikser. Rør inn plantebasert matfløte og lønnesirup. Smak til med salt og pepper. Hold varm – ikke kok kraftig nå.",
+          "Smør vegansk smør på utsiden av begge brødskivene. Legg vegansk skiveost mellom dem, smør-siden ut.",
+          "Stek sandwichen i en tørr panne på middels varme, 3 min per side, til gyllenbrun og osten smelter. Press lett ned med spatel.",
+          "Skjær sandwichen diagonalt. Server tomatsuppen i en dyp bolle med en skvett fersk basilikum og grov pepper på toppen. Grilled cheese ved siden for dypping."
+        ]
+      }
+    ],
+    "middag": [
+      {
+        "id": "m1",
+        "category": "middag",
+        "name": "Linsegryte med rotgrønnsaker og persille-pesto",
+        "subtitle": "Krydret beluga-linser med søtpotet og basmatiris, toppet med silkemyk urtepesto",
+        "time": "40 min",
+        "macros": { "kcal": 870, "protein": 44, "karb": 115, "fett": 24 },
+        "ingredients": [
+          { "section": "Linsegryte" },
+          { "a": "≈100 g", "i": "beluga-linser (tørre)", "n": "beluga-linser", "v": 100, "u": "g" },
+          { "a": "1 stor", "i": "gulrot, i terninger (~80 g)", "n": "gulrot", "v": 80, "u": "g" },
+          { "a": "½ liten", "i": "søtpotet, i terninger (~120 g)", "n": "søtpotet", "v": 120, "u": "g" },
+          { "a": "1 stor", "i": "løk, finhakket (~100 g)", "n": "løk", "v": 100, "u": "g" },
+          { "a": "2 fedd", "i": "hvitløk", "n": "hvitløk", "v": 2, "u": "fedd" },
+          { "a": "1 ss", "i": "tomatpuré", "n": "tomatpuré", "v": 15, "u": "g" },
+          { "a": "1 ts", "i": "spisskummen" },
+          { "a": "1 ts", "i": "røkt paprika" },
+          { "a": "≈3 dl", "i": "grønnsaksbuljong" },
+          { "a": "2 ts", "i": "olivenolje (extra virgin)" },
+          { "section": "Ris" },
+          { "a": "≈40 g", "i": "basmatiris (tørr)", "n": "basmatiris", "v": 40, "u": "g" },
+          { "section": "Persille-pesto" },
+          { "a": "1 stor neve", "i": "fersk persille (~20 g)", "n": "persille", "v": 20, "u": "g" },
+          { "a": "1 ss", "i": "valnøtter (~10 g)", "n": "valnøtter", "v": 10, "u": "g" },
+          { "a": "1 fedd", "i": "hvitløk", "n": "hvitløk", "v": 1, "u": "fedd" },
+          { "a": "1 ss", "i": "næringsgjær", "n": "næringsgjær", "v": 5, "u": "g" },
+          { "a": "½", "i": "sitron (saft)", "n": "sitron", "v": 0.5, "u": "stk" },
+          { "a": "1 ss", "i": "olivenolje (extra virgin)" },
+          { "section": "Topping" },
+          { "a": "1 ss", "i": "gresskarfrø", "n": "gresskarfrø", "v": 10, "u": "g" },
+          { "a": "", "i": "flaksalt og grov pepper" }
+        ],
+        "method": [
+          "Skyll beluga-linsene godt i kaldt vann og la renne av.",
+          "Sett basmatirisen på koking i lett saltet vann etter pakkens anvisning – den skal være ferdig samtidig med gryta.",
+          "Varm olivenolje i en gryte på middels varme. Sauté finhakket løk i 5–6 min til myk og søtlig. Tilsett finhakket hvitløk, spisskummen og røkt paprika, og stek 1 min til til krydderne dufter.",
+          "Rør inn tomatpuré og stek 1 min til den mørkner.",
+          "Tilsett gulrot- og søtpotetterningene og de avrente linsene. Hell over grønnsaksbuljong, kok opp og la putre under lokk i 25 min til linsene er møre og rotgrønnsakene gjennomkokte. Smak til med salt og pepper mot slutten.",
+          "Mens gryten putrer: tørrist valnøttene lett i en tørr panne i 2 min. Ha persille, ristede valnøtter, hvitløk, næringsgjær, sitronsaft og en klype salt i en minihakker. Tilsett olivenolje gradvis og kjør til pesto-konsistens.",
+          "Tørrist gresskarfrøene i samme panne i 2 min til de spretter lett.",
+          "Server linsegryten i dype boller med basmatiris ved siden. Skje pestoen sjenerøst over, dryss med gresskarfrø, flaksalt og grov pepper."
+        ]
+      },
+      {
+        "id": "m2",
+        "category": "middag",
+        "name": "Tempeh-bowl med miso-aubergine og tahini-dressing",
+        "subtitle": "Med jasminris, knasende grønnsaker og ristede sesamfrø",
+        "time": "30 min",
+        "macros": { "kcal": 860, "protein": 40, "karb": 100, "fett": 32 },
+        "ingredients": [
+          { "section": "Tempeh" },
+          { "a": "≈140 g", "i": "tempeh, i terninger", "n": "tempeh", "v": 140, "u": "g" },
+          { "a": "1 ss", "i": "tamari" },
+          { "a": "1 ts", "i": "lønnesirup" },
+          { "a": "1 fedd", "i": "hvitløk (revet)", "n": "hvitløk", "v": 1, "u": "fedd" },
+          { "a": "1 ts", "i": "fersk ingefær (revet)" },
+          { "a": "2 ts", "i": "olivenolje (steking)" },
+          { "section": "Miso-aubergine" },
+          { "a": "½ stor", "i": "aubergine (~150 g), i staver", "n": "aubergine", "v": 150, "u": "g" },
+          { "a": "1 ss", "i": "hvit miso", "n": "miso", "v": 15, "u": "g" },
+          { "a": "1 ts", "i": "lønnesirup" },
+          { "a": "1 ts", "i": "olivenolje" },
+          { "section": "Karbo" },
+          { "a": "≈65 g", "i": "jasminris (tørr)", "n": "jasminris", "v": 65, "u": "g" },
+          { "section": "Bowl" },
+          { "a": "½ moden", "i": "avokado (~70 g), i skiver", "n": "avokado", "v": 70, "u": "g" },
+          { "a": "½", "i": "agurk (~60 g), i terninger", "n": "agurk", "v": 60, "u": "g" },
+          { "a": "1 liten", "i": "gulrot (~30 g), grovrevet", "n": "gulrot", "v": 30, "u": "g" },
+          { "a": "1", "i": "vårløk, tynt skivet", "n": "vårløk", "v": 1, "u": "stk" },
+          { "section": "Tahini-dressing" },
+          { "a": "2 ts", "i": "tahini", "n": "tahini", "v": 10, "u": "g" },
+          { "a": "1 ts", "i": "tamari" },
+          { "a": "½", "i": "lime (saft)", "n": "lime", "v": 0.5, "u": "stk" },
+          { "a": "1 ss", "i": "vann" },
+          { "section": "Topping" },
+          { "a": "1 ts", "i": "sesamfrø", "n": "sesamfrø", "v": 5, "u": "g" },
+          { "a": "1 liten neve", "i": "fersk koriander" },
+          { "a": "", "i": "flaksalt" }
+        ],
+        "method": [
+          "Kok jasminrisen etter pakkens anvisning (~12 min). Hold varm.",
+          "Bland tamari, lønnesirup, raspet hvitløk og ingefær i en bolle. Vend tempeh-terningene i marinaden og la trekke i 10 min mens du forbereder resten.",
+          "Forvarm ovn til 220°C. Pisk sammen hvit miso, lønnesirup og olivenolje. Pensle aubergine-stavene generøst med miso-glaze.",
+          "Stek aubergine i ovn (eller grillpanne) i 12–15 min til myke og karamelliserte.",
+          "Stek tempeh i olivenolje på middels høy varme til gyllent og sprøtt på alle sider (~5 min).",
+          "Pisk tahini-dressing: rør tahini med tamari, limesaft og vann til en glatt, slik saus. Tilsett mer vann om nødvendig.",
+          "Tørrist sesamfrø i tørr panne i ~1 min.",
+          "Anrett: jasminris i bunnen av en dyp bolle. Plasser tempeh, miso-aubergine, avokado-skiver, agurk og revet gulrot i adskilte hauger. Skje tahini-dressing generøst over.",
+          "Dryss vårløk, sesamfrø, koriander og flaksalt over alt."
+        ]
+      },
+      {
+        "id": "m3",
+        "category": "middag",
+        "name": "Seitan-biff med rødvinssaus og potetmos",
+        "subtitle": "Bistro-klassiker med pannestekt seitan, fløyelsmyk potetmos og sjalott-rødvinsreduksjon",
+        "time": "35 min",
+        "macros": { "kcal": 840, "protein": 48, "karb": 92, "fett": 26 },
+        "ingredients": [
+          { "section": "Seitan" },
+          { "a": "≈150 g", "i": "seitan (biff- eller filetformet)", "n": "seitan", "v": 150, "u": "g" },
+          { "a": "1 ss", "i": "olivenolje (steking)" },
+          { "a": "1 ts", "i": "tamari" },
+          { "section": "Potetmos" },
+          { "a": "≈300 g", "i": "mandelpoteter, skrelt", "n": "mandelpoteter", "v": 300, "u": "g" },
+          { "a": "1½ dl", "i": "plantebasert matfløte (~150 g)", "n": "plantebasert matfløte", "v": 150, "u": "g" },
+          { "a": "1 tommel", "i": "vegansk smør", "n": "vegansk smør", "v": 12, "u": "g" },
+          { "section": "Rødvinssaus" },
+          { "a": "1", "i": "sjalottløk, finhakket (~30 g)", "n": "sjalottløk", "v": 30, "u": "g" },
+          { "a": "1 fedd", "i": "hvitløk", "n": "hvitløk", "v": 1, "u": "fedd" },
+          { "a": "1 dl", "i": "rødvin (~100 g)" },
+          { "a": "1 dl", "i": "grønnsaksbuljong" },
+          { "a": "1 ts", "i": "tomatpuré", "n": "tomatpuré", "v": 5, "u": "g" },
+          { "a": "1 tommel", "i": "vegansk smør", "n": "vegansk smør", "v": 10, "u": "g" },
+          { "a": "1 kvist", "i": "fersk timian" },
+          { "a": "", "i": "fersk persille, flaksalt og grov pepper" }
+        ],
+        "method": [
+          "Skrell og kok mandelpotetene i lett saltet vann til de er gjennomkokte (12–15 min). Sil av og la dampe seg tørre i kjelen.",
+          "Varm plantebasert matfløte og 1 tommel vegansk smør i en liten kjele til smøret smelter. Mos potetene varme med fløte-blandingen til silkemyk konsistens. Smak til med salt.",
+          "Tørk seitan-biffene og krydre med pepper.",
+          "Varm olivenolje i en støpejernspanne på høy varme. Stek seitan 2–3 min per side til pent gylden skorpe. Pensle med tamari de siste 30 sek for glans. Ta ut og la hvile.",
+          "I samme panne: skru ned varmen. Tilsett finhakket sjalott og hvitløk, stek 2 min til myk.",
+          "Hell på rødvin og la koke kraftig 2–3 min til halvparten er fordampet. Tilsett buljong, tomatpuré og timian-kvist. La putre 4–5 min til redusert til en glatt saus.",
+          "Pisk inn en tommel vegansk smør for glans. Smak til med salt og pepper. Sil eventuelt sausen.",
+          "Anrett potetmos på en varm tallerken. Skjær seitanen i tykke skiver mot fiberen og legg over mosen. Hell rødvinssausen sjenerøst over. Topp med fersk persille."
+        ]
+      },
+      {
+        "id": "m4",
+        "category": "middag",
+        "name": "Aubergine-parmigiana med polenta",
+        "subtitle": "Lag på lag av ovnsbakt aubergine, tomatsaus og vegansk ost – med kremet polenta",
+        "time": "50 min",
+        "macros": { "kcal": 830, "protein": 26, "karb": 96, "fett": 32 },
+        "ingredients": [
+          { "section": "Aubergine" },
+          { "a": "1 stor", "i": "aubergine (~300 g), i ½ cm skiver", "n": "aubergine", "v": 300, "u": "g" },
+          { "a": "2 ss", "i": "olivenolje" },
+          { "section": "Tomatsaus" },
+          { "a": "1 boks", "i": "hakkede tomater (~400 g)", "n": "hakkede tomater", "v": 400, "u": "g" },
+          { "a": "2 fedd", "i": "hvitløk", "n": "hvitløk", "v": 2, "u": "fedd" },
+          { "a": "1 ts", "i": "tørket oregano" },
+          { "a": "1 ts", "i": "olivenolje" },
+          { "section": "Ost" },
+          { "a": "≈50 g", "i": "vegansk revet ost (mozzarella-type)", "n": "vegansk revet ost", "v": 50, "u": "g" },
+          { "a": "2 ss", "i": "vegansk parmesan (~15 g)", "n": "vegansk parmesan", "v": 15, "u": "g" },
+          { "section": "Polenta" },
+          { "a": "≈60 g", "i": "polenta (tørr)", "n": "polenta", "v": 60, "u": "g" },
+          { "a": "3 dl", "i": "grønnsaksbuljong" },
+          { "a": "1 ss", "i": "vegansk smør", "n": "vegansk smør", "v": 12, "u": "g" },
+          { "a": "1 ss", "i": "vegansk parmesan (i polenta)", "n": "vegansk parmesan", "v": 8, "u": "g" },
+          { "a": "", "i": "fersk basilikum, flaksalt og grov pepper" }
+        ],
+        "method": [
+          "Forvarm ovn til 220°C. Legg aubergine-skivene på et stekebrett, pensle med olivenolje og krydre med salt. Stek 15–18 min til myke og gyllen-brune. Skru ned ovnen til 200°C.",
+          "Mens auberginen steker: lag tomatsausen. Varm olivenolje i en kjele, stek finhakket hvitløk 30 sek. Tilsett hakkede tomater, oregano og en klype salt. La putre 10 min til tykk. Smak til.",
+          "Bygg parmigianaen i en liten ildfast form: tomatsaus i bunnen, så et lag aubergine, så litt revet vegansk ost. Gjenta lagene og avslutt med tomatsaus, revet ost og parmesan på toppen.",
+          "Stek i 15 min til osten bobler og er gyllen.",
+          "Mens parmigianaen stekes: kok opp grønnsaksbuljong. Hell i polenta i en tynn stråle under konstant røring. Skru ned til lav varme og la putre 5–8 min til kremet. Rør inn vegansk smør og parmesan. Smak til med salt.",
+          "La parmigianaen hvile 5 min etter den kommer ut av ovnen.",
+          "Server polenta på dype tallerkener med en sjenerøs porsjon parmigiana på toppen. Dryss med fersk basilikum og grov pepper."
+        ]
+      },
+      {
+        "id": "m5",
+        "category": "middag",
+        "name": "Sweet potato shepherd's pie med linsefyll",
+        "subtitle": "Krydret linsegryte med gulrot og champignon, toppet med kremet søtpotetmos",
+        "time": "45 min",
+        "macros": { "kcal": 850, "protein": 38, "karb": 122, "fett": 20 },
+        "ingredients": [
+          { "section": "Linsefyll" },
+          { "a": "≈90 g", "i": "grønne linser (tørre)", "n": "grønne linser", "v": 90, "u": "g" },
+          { "a": "1 stor", "i": "løk, finhakket (~100 g)", "n": "løk", "v": 100, "u": "g" },
+          { "a": "1 stor", "i": "gulrot, i terninger (~80 g)", "n": "gulrot", "v": 80, "u": "g" },
+          { "a": "≈100 g", "i": "champignon, finhakket", "n": "champignon", "v": 100, "u": "g" },
+          { "a": "2 fedd", "i": "hvitløk", "n": "hvitløk", "v": 2, "u": "fedd" },
+          { "a": "1 ss", "i": "tomatpuré", "n": "tomatpuré", "v": 15, "u": "g" },
+          { "a": "1 ts", "i": "tamari" },
+          { "a": "1 ts", "i": "tørket timian" },
+          { "a": "1 ts", "i": "røkt paprika" },
+          { "a": "2 dl", "i": "grønnsaksbuljong" },
+          { "a": "1 ss", "i": "olivenolje" },
+          { "section": "Søtpotetmos" },
+          { "a": "≈350 g", "i": "søtpotet, i terninger", "n": "søtpotet", "v": 350, "u": "g" },
+          { "a": "1 tommel", "i": "vegansk smør", "n": "vegansk smør", "v": 12, "u": "g" },
+          { "a": "1 ss", "i": "plantebasert matfløte (~15 g)", "n": "plantebasert matfløte", "v": 15, "u": "g" },
+          { "a": "", "i": "fersk persille, flaksalt og grov pepper" }
+        ],
+        "method": [
+          "Forvarm ovn til 200°C. Skyll grønne linser i kaldt vann og la renne av.",
+          "Kok søtpotetene i lett saltet vann til de er gjennomkokte (12–15 min). Sil av og mos varme med vegansk smør og plantebasert matfløte. Smak til med salt.",
+          "Mens potetene koker: varm olivenolje i en stor panne. Sauté finhakket løk og gulrot i 6–7 min til myke. Tilsett finhakket hvitløk og champignon, stek 4–5 min til soppen har gitt fra seg væsken og blitt karamellisert.",
+          "Rør inn tomatpuré, tørket timian og røkt paprika. Stek 1 min.",
+          "Tilsett linser, grønnsaksbuljong og tamari. La putre under lokk i 18–20 min til linsene er møre og det meste av væsken er redusert. Smak til med salt og pepper. Massen skal være fuktig men ikke våt.",
+          "Hell linsefyllet i en liten ildfast form. Topp med søtpotetmosen og dra furer over toppen med en gaffel (for sprø kanter).",
+          "Stek i ovn i 18–20 min til toppen er gyllen og det bobler i kantene.",
+          "La hvile 5 min. Server med raust fersk persille og grov pepper."
+        ]
+      },
+      {
+        "id": "m6",
+        "category": "middag",
+        "name": "Pad thai med marinert tofu og peanøtter",
+        "subtitle": "Thai-klassiker med risnudler, søt-syrlig tamarind-saus og ristede peanøtter",
+        "time": "25 min",
+        "macros": { "kcal": 870, "protein": 36, "karb": 110, "fett": 28 },
+        "ingredients": [
+          { "section": "Nudler & tofu" },
+          { "a": "≈90 g", "i": "risnudler (tørre)", "n": "risnudler", "v": 90, "u": "g" },
+          { "a": "≈140 g", "i": "marinert tofu (ferdigstekt), i terninger", "n": "marinert tofu", "v": 140, "u": "g" },
+          { "section": "Saus" },
+          { "a": "1½ ss", "i": "tamarind-pasta" },
+          { "a": "1 ss", "i": "tamari" },
+          { "a": "1 ss", "i": "lønnesirup" },
+          { "a": "1 ts", "i": "chiliflak" },
+          { "section": "Wok" },
+          { "a": "2", "i": "vårløk, i biter", "n": "vårløk", "v": 2, "u": "stk" },
+          { "a": "2 fedd", "i": "hvitløk (finhakket)", "n": "hvitløk", "v": 2, "u": "fedd" },
+          { "a": "1 ts", "i": "fersk ingefær (revet)" },
+          { "a": "1 håndfull", "i": "spirer eller tynt skivet kål (~50 g)", "n": "spirer", "v": 50, "u": "g" },
+          { "a": "1 liten", "i": "gulrot, julienne (~40 g)", "n": "gulrot", "v": 40, "u": "g" },
+          { "a": "1 ss", "i": "sesamolje (steking)" },
+          { "section": "Topping" },
+          { "a": "2 ss", "i": "peanøtter, grovhakkede (~20 g)", "n": "peanøtter", "v": 20, "u": "g" },
+          { "a": "1", "i": "lime, i båter", "n": "lime", "v": 1, "u": "stk" },
+          { "a": "1 liten neve", "i": "fersk koriander" },
+          { "a": "", "i": "ekstra chiliflak, flaksalt" }
+        ],
+        "method": [
+          "Bløtlegg risnudlene i varmt (ikke kokende) vann i 8–10 min til myke men fortsatt litt al dente. Sil av.",
+          "Tørrist peanøttene i en tørr panne på middels varme i 2–3 min. Avkjøl og hakk grovt.",
+          "Pisk sammen tamarind-pasta, tamari, lønnesirup og chiliflak i en liten skål.",
+          "Varm sesamolje i en wok eller stor panne på høy varme. Tilsett finhakket hvitløk, ingefær og vårløk. Stek 30 sek.",
+          "Tilsett julienne av gulrot og spirer/kål. Stek 1–2 min.",
+          "Tilsett de bløtlagte nudlene og sausen. Bland godt med to spatler og stek 2–3 min til nudlene har sugd opp sausen og er gjennomvarme.",
+          "Rør inn marinert tofu-terninger helt mot slutten – bare for å varme dem.",
+          "Anrett pad thaien på dype tallerkener. Topp med hakkede peanøtter, fersk koriander, ekstra chiliflak og en limebåt på siden."
+        ]
+      },
+      {
+        "id": "m7",
+        "category": "middag",
+        "name": "Kikertcurry med kokoskrem og spinat (chana saag)",
+        "subtitle": "Indisk-inspirert kremet curry med kikerter, spinat og garam masala",
+        "time": "30 min",
+        "macros": { "kcal": 880, "protein": 28, "karb": 108, "fett": 30 },
+        "ingredients": [
+          { "section": "Curry" },
+          { "a": "≈200 g", "i": "kikerter, avrent (1 boks)", "n": "kikerter", "v": 200, "u": "g" },
+          { "a": "≈150 g", "i": "fersk spinat (eller 100 g frossen)", "n": "spinat", "v": 150, "u": "g" },
+          { "a": "1 stor", "i": "løk, finhakket (~100 g)", "n": "løk", "v": 100, "u": "g" },
+          { "a": "3 fedd", "i": "hvitløk", "n": "hvitløk", "v": 3, "u": "fedd" },
+          { "a": "1 ss", "i": "fersk ingefær (revet)" },
+          { "a": "1 boks", "i": "hakkede tomater (~400 g)", "n": "hakkede tomater", "v": 400, "u": "g" },
+          { "a": "≈150 g", "i": "kokoskrem (boks)", "n": "kokoskrem", "v": 150, "u": "g" },
+          { "a": "1 ss", "i": "olivenolje" },
+          { "a": "1 ts", "i": "garam masala" },
+          { "a": "1 ts", "i": "spisskummen, malt" },
+          { "a": "½ ts", "i": "kurkuma" },
+          { "a": "¼ ts", "i": "chiliflak" },
+          { "section": "Ris" },
+          { "a": "≈60 g", "i": "basmatiris (tørr)", "n": "basmatiris", "v": 60, "u": "g" },
+          { "section": "Topping" },
+          { "a": "½", "i": "sitron", "n": "sitron", "v": 0.5, "u": "stk" },
+          { "a": "", "i": "fersk koriander, flaksalt" }
+        ],
+        "method": [
+          "Sett basmatirisen på koking i lett saltet vann etter pakkens anvisning.",
+          "Varm olivenolje i en gryte. Sauté finhakket løk i 6–7 min til myk og lett gyllen.",
+          "Tilsett raspet hvitløk og ingefær. Stek 1 min.",
+          "Rør inn garam masala, spisskummen, kurkuma og chiliflak. Stek 30 sek.",
+          "Hell på hakkede tomater og kokoskrem. La putre 8–10 min til sausen er tykk og smakene har gått sammen.",
+          "Tilsett kikertene og la varmes gjennom 3 min.",
+          "Rør inn spinaten håndfull for håndfull til den faller sammen (1–2 min).",
+          "Smak til med flaksalt og en god skvett sitronsaft.",
+          "Server med basmatiris og raust fersk koriander."
+        ]
+      },
+      {
+        "id": "m8",
+        "category": "middag",
+        "name": "Vegansk schnitzel med potetmos og brun saus",
+        "subtitle": "Tysk-norsk komfort med sprø schnitzel, kremet potetmos og soppsaus",
+        "time": "30 min",
+        "macros": { "kcal": 860, "protein": 36, "karb": 92, "fett": 32 },
+        "ingredients": [
+          { "section": "Schnitzel" },
+          { "a": "≈140 g", "i": "vegansk schnitzel (1–2 stk)", "n": "vegansk schnitzel", "v": 140, "u": "g" },
+          { "a": "1 ss", "i": "olivenolje (steking)" },
+          { "section": "Potetmos" },
+          { "a": "≈300 g", "i": "mandelpoteter, skrelt", "n": "mandelpoteter", "v": 300, "u": "g" },
+          { "a": "1 dl", "i": "plantebasert matfløte (~100 g)", "n": "plantebasert matfløte", "v": 100, "u": "g" },
+          { "a": "1 tommel", "i": "vegansk smør", "n": "vegansk smør", "v": 12, "u": "g" },
+          { "section": "Soppsaus" },
+          { "a": "≈150 g", "i": "champignon, skivet", "n": "champignon", "v": 150, "u": "g" },
+          { "a": "1 liten", "i": "sjalottløk, finhakket (~30 g)", "n": "sjalottløk", "v": 30, "u": "g" },
+          { "a": "1 fedd", "i": "hvitløk", "n": "hvitløk", "v": 1, "u": "fedd" },
+          { "a": "1 dl", "i": "plantebasert matfløte (~100 g)", "n": "plantebasert matfløte", "v": 100, "u": "g" },
+          { "a": "1 dl", "i": "grønnsaksbuljong" },
+          { "a": "1 ts", "i": "dijon-sennep" },
+          { "a": "1 ts", "i": "tamari" },
+          { "a": "1 tommel", "i": "vegansk smør", "n": "vegansk smør", "v": 10, "u": "g" },
+          { "section": "Servering" },
+          { "a": "1 ss", "i": "tyttebær-syltetøy (~15 g)", "n": "tyttebær-syltetøy", "v": 15, "u": "g" },
+          { "a": "½", "i": "sitron, i båter", "n": "sitron", "v": 0.5, "u": "stk" },
+          { "a": "", "i": "fersk persille, flaksalt og grov pepper" }
+        ],
+        "method": [
+          "Skrell og kok mandelpotetene i lett saltet vann til gjennomkokte (12–15 min). Sil av og la dampe seg tørre.",
+          "Mos potetene varme med plantebasert matfløte og 1 tommel vegansk smør til silkemyk. Smak til med salt. Hold varm.",
+          "Soppsaus: smelt 1 tommel vegansk smør i en panne. Sauté finhakket sjalott i 3 min. Tilsett skivet champignon og stek 5–6 min på høy varme til soppen er gyllen og har gitt fra seg væsken.",
+          "Tilsett finhakket hvitløk, stek 1 min. Hell på grønnsaksbuljong og la koke ned med halvparten (3 min).",
+          "Rør inn plantebasert matfløte, dijon og tamari. La putre 2–3 min til sausen tykner litt. Smak til med salt og pepper.",
+          "Mens sausen putrer: stek vegansk schnitzel i en panne med olivenolje etter pakkens anvisning – vanligvis 2–3 min per side til sprø og gyllen.",
+          "Anrett potetmos i midten av en varm tallerken, schnitzel på siden. Hell soppsausen over schnitzelen.",
+          "Topp med en liten klatt tyttebær-syltetøy, en sitronbåt og raust fersk persille."
+        ]
+      },
+      {
+        "id": "m9",
+        "category": "middag",
+        "name": "Vegansk burger med søtpotetfries og aioli",
+        "subtitle": "Saftig vegansk burger med smeltet ost, salat og dijon-aioli – søtpotetfries på siden",
+        "time": "35 min",
+        "macros": { "kcal": 880, "protein": 32, "karb": 96, "fett": 36 },
+        "ingredients": [
+          { "section": "Søtpotetfries" },
+          { "a": "≈300 g", "i": "søtpotet, i staver", "n": "søtpotet", "v": 300, "u": "g" },
+          { "a": "1 ss", "i": "olivenolje" },
+          { "a": "1 ts", "i": "røkt paprika" },
+          { "section": "Burger" },
+          { "a": "≈130 g", "i": "vegansk burger (1 stk)", "n": "vegansk burger", "v": 130, "u": "g" },
+          { "a": "1", "i": "burgerbrød (~70 g)", "n": "burgerbrød", "v": 70, "u": "g" },
+          { "a": "1 skive", "i": "vegansk skiveost (~20 g)", "n": "vegansk skiveost", "v": 20, "u": "g" },
+          { "a": "2 ss", "i": "vegansk aioli", "n": "vegansk aioli", "v": 30, "u": "g" },
+          { "a": "1 ts", "i": "dijon-sennep" },
+          { "a": "1 neve", "i": "romanosalat (~25 g)", "n": "romanosalat", "v": 25, "u": "g" },
+          { "a": "1", "i": "tomat, i tykke skiver (~80 g)", "n": "tomat", "v": 80, "u": "g" },
+          { "a": "≈30 g", "i": "rødløk, tynt skivet", "n": "rødløk", "v": 30, "u": "g" },
+          { "a": "1 ss", "i": "hvitvinseddik (sylting)" },
+          { "a": "1 ts", "i": "olivenolje (steking)" },
+          { "a": "", "i": "flaksalt og grov pepper" }
+        ],
+        "method": [
+          "Forvarm ovn til 220°C. Skiv søtpotet i staver, vend i olivenolje, røkt paprika og salt. Spre på et stekebrett (ikke for tett – de skal være sprø). Stek 22–25 min, snu halvveis, til gyllne og sprø.",
+          "Skiv rødløk tynt, legg i en liten bolle med hvitvinseddik og en klype salt. La syltes mens du jobber.",
+          "Bland vegansk aioli med dijon-sennep i en liten skål.",
+          "Stek den veganske burgeren i olivenolje på middels høy varme etter pakkens anvisning (vanligvis 3–4 min per side). Mot slutten av stekingen, legg vegansk skiveost over burgeren og dekk med lokk i 1 min så osten smelter.",
+          "Mens burgeren steker: del burgerbrødet i to og rist det lett i en tørr panne eller under grillen i ovnen.",
+          "Bygg burgeren: dijon-aioli på begge brødhalvdeler, romanosalat på den nederste, så tomatskiver, så burger med smeltet ost. Topp med syltet rødløk. Legg på overdelen.",
+          "Server med søtpotetfries og en ekstra klatt aioli til dypping."
+        ]
+      },
+      {
+        "id": "m10",
+        "category": "middag",
+        "name": "Vegansk kjøttboller i tomatsaus med spaghetti",
+        "subtitle": "Italiensk-amerikansk klassiker med ferdige kjøttboller, hjemmelaget marinara og parmesan",
+        "time": "25 min",
+        "macros": { "kcal": 870, "protein": 38, "karb": 102, "fett": 28 },
+        "ingredients": [
+          { "section": "Pasta" },
+          { "a": "≈90 g", "i": "spaghetti (tørr)", "n": "spaghetti", "v": 90, "u": "g" },
+          { "section": "Kjøttboller" },
+          { "a": "≈150 g", "i": "vegansk kjøttboller (~6–8 stk)", "n": "vegansk kjøttboller", "v": 150, "u": "g" },
+          { "a": "1 ss", "i": "olivenolje (steking)" },
+          { "section": "Marinara" },
+          { "a": "1 boks", "i": "hakkede tomater (~400 g)", "n": "hakkede tomater", "v": 400, "u": "g" },
+          { "a": "3 fedd", "i": "hvitløk (skivet)", "n": "hvitløk", "v": 3, "u": "fedd" },
+          { "a": "1 ts", "i": "olivenolje" },
+          { "a": "1 ts", "i": "tørket oregano" },
+          { "a": "½ ts", "i": "chiliflak" },
+          { "a": "1 ts", "i": "lønnesirup" },
+          { "section": "Topping" },
+          { "a": "2 ss", "i": "vegansk parmesan, revet (~15 g)", "n": "vegansk parmesan", "v": 15, "u": "g" },
+          { "a": "", "i": "fersk basilikum, flaksalt og grov pepper" }
+        ],
+        "method": [
+          "Marinara: varm olivenolje i en kjele på middels varme. Stek skivet hvitløk 1 min til duftende men ikke brun. Tilsett chiliflak og oregano, stek 30 sek.",
+          "Hell i hakkede tomater og lønnesirup. La putre i 10–12 min til tykk og smakene har gått sammen. Smak til med salt og pepper.",
+          "Kok spaghetti etter pakkens anvisning i lett saltet vann (~9–10 min). Ta vare på litt pastavann før du siler av.",
+          "Stek vegansk kjøttboller i olivenolje på middels høy varme til varme og gyllne på alle sider (~5–6 min). Vend dem inn i marinaraen mot slutten så de blir glaserte i sausen.",
+          "Tilsett pastaen i sausen. Bland godt og tilsett en skvett pastavann hvis det er tørt.",
+          "Anrett på dype tallerkener. Topp med revet vegansk parmesan, raust fersk basilikum og grov pepper."
+        ]
+      },
+      {
+        "id": "m11",
+        "category": "middag",
+        "name": "Vegansk pølse med potetstappe og brun saus",
+        "subtitle": "Norsk hverdagsmat – grillpølse, kremet potetstappe og soppfond-saus med erter",
+        "time": "30 min",
+        "macros": { "kcal": 840, "protein": 28, "karb": 96, "fett": 34 },
+        "ingredients": [
+          { "section": "Pølser" },
+          { "a": "≈140 g", "i": "vegansk grillpølse (2 stk)", "n": "vegansk grillpølse", "v": 140, "u": "g" },
+          { "a": "1 ts", "i": "olivenolje (steking)" },
+          { "section": "Potetstappe" },
+          { "a": "≈350 g", "i": "mandelpoteter, skrelt", "n": "mandelpoteter", "v": 350, "u": "g" },
+          { "a": "1 dl", "i": "havredrikk (~100 g)", "n": "havredrikk", "v": 100, "u": "g" },
+          { "a": "1 tommel", "i": "vegansk smør", "n": "vegansk smør", "v": 12, "u": "g" },
+          { "section": "Brun saus" },
+          { "a": "1 liten", "i": "løk, finhakket (~80 g)", "n": "løk", "v": 80, "u": "g" },
+          { "a": "≈80 g", "i": "champignon, finhakket", "n": "champignon", "v": 80, "u": "g" },
+          { "a": "1 ss", "i": "vegansk smør (sauté)", "n": "vegansk smør", "v": 12, "u": "g" },
+          { "a": "1 ss", "i": "hvetemel" },
+          { "a": "3 dl", "i": "grønnsaksbuljong" },
+          { "a": "1 ts", "i": "tamari" },
+          { "a": "1 ts", "i": "tomatpuré", "n": "tomatpuré", "v": 5, "u": "g" },
+          { "section": "Servering" },
+          { "a": "≈80 g", "i": "frosne erter", "n": "erter", "v": 80, "u": "g" },
+          { "a": "1 ss", "i": "tyttebær-syltetøy (~15 g)", "n": "tyttebær-syltetøy", "v": 15, "u": "g" },
+          { "a": "", "i": "flaksalt og grov pepper" }
+        ],
+        "method": [
+          "Skrell og kok mandelpotetene i lett saltet vann til gjennomkokte (12–15 min). Sil av og la dampe seg tørre.",
+          "Mos potetene varme med havredrikk og 1 tommel vegansk smør til silkemyk konsistens. Smak til med salt. Hold varm.",
+          "Mens potetene koker: lag brun saus. Smelt 1 ss vegansk smør i en kjele. Sauté finhakket løk og champignon i 6–7 min til myk og karamellisert.",
+          "Strø over hvetemel og rør godt – stek 1 min for å koke ut melsmaken.",
+          "Hell på grønnsaksbuljong i en tynn stråle under konstant røring så det ikke klumper seg. Tilsett tomatpuré og tamari. La putre 4–5 min til sausen tykner. Smak til med salt og pepper.",
+          "Stek vegansk grillpølse i olivenolje i 4–5 min til pent gylden på alle sider.",
+          "Kok erter i lett saltet vann i 2–3 min, sil av.",
+          "Anrett en sjenerøs porsjon potetstappe på en varm tallerken. Legg pølser på siden, øs brun saus over pølsene. Server erter ved siden og en klatt tyttebær-syltetøy."
+        ]
+      },
+      {
+        "id": "m12",
+        "category": "middag",
+        "name": "Stuffed peppers med quinoa, sorte bønner og vegansk ost",
+        "subtitle": "Halverte paprika fylt med krydret quinoa-blanding, bakt med smeltet ost",
+        "time": "45 min",
+        "macros": { "kcal": 850, "protein": 32, "karb": 108, "fett": 26 },
+        "ingredients": [
+          { "section": "Paprika" },
+          { "a": "2 store", "i": "rød paprika (~360 g totalt)", "n": "rød paprika", "v": 360, "u": "g" },
+          { "section": "Fyll" },
+          { "a": "≈70 g", "i": "quinoa (tørr)", "n": "quinoa", "v": 70, "u": "g" },
+          { "a": "≈150 g", "i": "sorte bønner, avrent (¾ boks)", "n": "sorte bønner", "v": 150, "u": "g" },
+          { "a": "1 liten", "i": "løk, finhakket (~80 g)", "n": "løk", "v": 80, "u": "g" },
+          { "a": "2 fedd", "i": "hvitløk", "n": "hvitløk", "v": 2, "u": "fedd" },
+          { "a": "≈80 g", "i": "mais (boks eller frossen, tint)", "n": "mais", "v": 80, "u": "g" },
+          { "a": "1 boks", "i": "hakkede tomater (~200 g; ½ boks)", "n": "hakkede tomater", "v": 200, "u": "g" },
+          { "a": "1 ss", "i": "olivenolje" },
+          { "a": "1 ts", "i": "spisskummen" },
+          { "a": "1 ts", "i": "røkt paprika" },
+          { "a": "½ ts", "i": "chiliflak" },
+          { "section": "Topping" },
+          { "a": "≈40 g", "i": "vegansk revet ost (cheddar-type)", "n": "vegansk revet ost", "v": 40, "u": "g" },
+          { "a": "1 klatt", "i": "plantebasert crème fraîche (~30 g)", "n": "plantebasert crème fraîche", "v": 30, "u": "g" },
+          { "a": "1", "i": "lime, i båter", "n": "lime", "v": 1, "u": "stk" },
+          { "a": "", "i": "fersk koriander, flaksalt og grov pepper" }
+        ],
+        "method": [
+          "Forvarm ovn til 200°C.",
+          "Halver paprikaene på langs og fjern frø og hvite hinner. Legg dem skjærsiden opp i en ildfast form.",
+          "Kok quinoa etter pakkens anvisning (~15 min).",
+          "Varm olivenolje i en stor panne. Sauté finhakket løk i 5 min til myk. Tilsett finhakket hvitløk, spisskummen, røkt paprika og chiliflak. Stek 1 min.",
+          "Rør inn hakkede tomater, sorte bønner og mais. La putre 5 min.",
+          "Bland inn den kokte quinoaen. Smak til med salt og pepper.",
+          "Fyll paprika-halvdelene generøst med quinoa-blandingen og press den lett ned. Topp med revet vegansk ost.",
+          "Stek i ovn i 25–30 min til paprikaene er myke og osten er gyllen og bobler.",
+          "La hvile 5 min. Server med en klatt plantebasert crème fraîche over hver, raust fersk koriander, en limebåt på siden og grov pepper."
+        ]
+      }
+    ],
+    "snacks": [
+      {
+        "id": "s1",
+        "category": "snacks",
+        "name": "Edamame med havsalt og chiliflak",
+        "subtitle": "Dampet edamame i belg – proteinrik asiatisk pub-snack",
+        "time": "8 min",
+        "macros": { "kcal": 180, "protein": 16, "karb": 14, "fett": 7 },
+        "ingredients": [
+          { "a": "≈150 g", "i": "edamame i belg (frosne)", "n": "edamame", "v": 150, "u": "g" },
+          { "a": "", "i": "flaksalt og chiliflak" }
+        ],
+        "method": [
+          "Kok opp lett saltet vann i en kjele.",
+          "Tilsett de frosne edamame-belgene og kok 4–5 min til varme gjennom og lyst grønne. Sil av godt.",
+          "Hell over i en skål mens de fortsatt damper. Dryss raust med flaksalt og chiliflak mens de er varme.",
+          "Spis ved å klemme bønnene ut av belgen med tennene – belgene kastes."
+        ]
+      },
+      {
+        "id": "s2",
+        "category": "snacks",
+        "name": "Hummus med agurk og gulrot-stenger",
+        "subtitle": "Kremet kikertbasert dipp med olivenolje, røkt paprika og friske grønnsaker",
+        "time": "5 min",
+        "macros": { "kcal": 270, "protein": 9, "karb": 26, "fett": 14 },
+        "ingredients": [
+          { "a": "≈100 g", "i": "hummus (kjøpt eller hjemmelaget)", "n": "hummus", "v": 100, "u": "g" },
+          { "a": "≈80 g", "i": "agurk, i staver", "n": "agurk", "v": 80, "u": "g" },
+          { "a": "1 liten", "i": "gulrot, i staver (~60 g)", "n": "gulrot", "v": 60, "u": "g" },
+          { "a": "1 ts", "i": "olivenolje (extra virgin)" },
+          { "a": "", "i": "røkt paprika, flaksalt" }
+        ],
+        "method": [
+          "Skje hummusen i en grunn skål og lag en grop i midten med baksiden av en skje.",
+          "Hell olivenolje i gropen så det danner en liten oljerand.",
+          "Dryss røkt paprika og en liten klype flaksalt over.",
+          "Skjær agurk og gulrot i lange staver og legg ved siden av hummusen for dypping."
+        ]
+      },
+      {
+        "id": "s3",
+        "category": "snacks",
+        "name": "Ristede kikerter med røkt paprika",
+        "subtitle": "Knasende, salt og umami – perfekt til film eller før middag",
+        "time": "30 min",
+        "macros": { "kcal": 240, "protein": 11, "karb": 32, "fett": 7 },
+        "ingredients": [
+          { "a": "≈200 g", "i": "kikerter, avrent (1 boks)", "n": "kikerter", "v": 200, "u": "g" },
+          { "a": "1 ss", "i": "olivenolje" },
+          { "a": "1 ts", "i": "røkt paprika" },
+          { "a": "½ ts", "i": "spisskummen" },
+          { "a": "½ ts", "i": "hvitløkspulver" },
+          { "a": "", "i": "flaksalt og chiliflak" }
+        ],
+        "method": [
+          "Forvarm ovn til 220°C.",
+          "Tørk kikertene veldig godt med et kjøkkenhåndkle – jo tørrere, jo sprøere. Fjern løse skall som faller av.",
+          "Vend kikertene i olivenolje på et stekebrett. Stek 20–25 min, rist brettet halvveis, til de er gylne og sprø (sjekk en – den skal være knasende, ikke seig).",
+          "Mens kikertene er varme: vend dem umiddelbart i en bolle med røkt paprika, spisskummen, hvitløkspulver, en raus klype flaksalt og chiliflak.",
+          "Avkjøl litt før servering. Best samme dag – de mister sprøhet over natten."
+        ]
+      },
+      {
+        "id": "s4",
+        "category": "snacks",
+        "name": "Eple med mandelsmør og kanel",
+        "subtitle": "Søtt, syrlig og mettende – tar 30 sekunder",
+        "time": "2 min",
+        "macros": { "kcal": 250, "protein": 6, "karb": 28, "fett": 14 },
+        "ingredients": [
+          { "a": "1 medium", "i": "skarpt eple, Aroma eller Granny Smith (~160 g)", "n": "eple", "v": 160, "u": "g" },
+          { "a": "1½ ss", "i": "mandelsmør", "n": "mandelsmør", "v": 24, "u": "g" },
+          { "a": "", "i": "kanel, en klype flaksalt" }
+        ],
+        "method": [
+          "Skjær eplet i båter – la skallet være på for fargen og biten.",
+          "Bred mandelsmør generøst på hver båt, eller legg det i en liten skål for dypping.",
+          "Dryss kanel og en liten klype flaksalt over."
+        ]
+      },
+      {
+        "id": "s5",
+        "category": "snacks",
+        "name": "Vegansk ost og knekkebrød med syltet rødløk",
+        "subtitle": "Skandinavisk snack-platter med cheddar-type ost og syrlig rødløk",
+        "time": "10 min",
+        "macros": { "kcal": 320, "protein": 8, "karb": 32, "fett": 18 },
+        "ingredients": [
+          { "a": "≈50 g", "i": "vegansk ost i blokk (cheddar-type)", "n": "vegansk ost i blokk", "v": 50, "u": "g" },
+          { "a": "3 stk", "i": "knekkebrød (~30 g)", "n": "knekkebrød", "v": 30, "u": "g" },
+          { "a": "≈30 g", "i": "rødløk, tynt skivet", "n": "rødløk", "v": 30, "u": "g" },
+          { "a": "1 ss", "i": "hvitvinseddik" },
+          { "a": "1 ts", "i": "lønnesirup" },
+          { "a": "1 håndfull", "i": "rucola eller karse (~10 g)", "n": "rucola", "v": 10, "u": "g" },
+          { "a": "", "i": "flaksalt og grov pepper" }
+        ],
+        "method": [
+          "Skiv rødløken tynt og legg i en liten bolle med hvitvinseddik, lønnesirup og en klype salt. La syltes i 10 min.",
+          "Skjær vegansk ost i tynne skiver.",
+          "Anrett knekkebrødet på et fjøl. Legg osteskiver på hver, topp med syltet rødløk og litt rucola.",
+          "Avslutt med flaksalt og grov pepper."
+        ]
+      }
+    ],
+    "dessert": [
+      {
+        "id": "d1",
+        "category": "dessert",
+        "name": "Vegansk sjokoladekake med rødbete",
+        "subtitle": "Tett, fuktig fudgekake der revet rødbete gjør magien – ingen smaker det",
+        "time": "55 min (40 min steking)",
+        "macros": { "kcal": 420, "protein": 6, "karb": 56, "fett": 20 },
+        "ingredients": [
+          { "section": "Kake" },
+          { "a": "≈180 g", "i": "hvetemel", "n": "hvetemel", "v": 180, "u": "g" },
+          { "a": "≈150 g", "i": "sukker", "n": "sukker", "v": 150, "u": "g" },
+          { "a": "≈40 g", "i": "kakao (usøtet)", "n": "kakao", "v": 40, "u": "g" },
+          { "a": "≈150 g", "i": "rødbete, fint revet (rå)", "n": "rødbete", "v": 150, "u": "g" },
+          { "a": "≈80 g", "i": "vegansk smør, smeltet", "n": "vegansk smør", "v": 80, "u": "g" },
+          { "a": "2 dl", "i": "soyadrikk (~200 g)", "n": "soyadrikk", "v": 200, "u": "g" },
+          { "a": "1 dl", "i": "sterk kaffe, avkjølt (~100 g)" },
+          { "a": "1½ ts", "i": "bakepulver" },
+          { "a": "1 ts", "i": "natron" },
+          { "a": "1 ts", "i": "eplecidereddik" },
+          { "a": "1 ts", "i": "vaniljesukker" },
+          { "a": "½ ts", "i": "salt" },
+          { "section": "Sjokoladeglasur" },
+          { "a": "≈80 g", "i": "mørk sjokolade 70% (vegansk)", "n": "mørk sjokolade", "v": 80, "u": "g" },
+          { "a": "≈40 g", "i": "vegansk smør", "n": "vegansk smør", "v": 40, "u": "g" },
+          { "a": "1 ss", "i": "lønnesirup" },
+          { "section": "Topping (valgfritt)" },
+          { "a": "", "i": "1 ss kakaonibs eller flaksalt" }
+        ],
+        "method": [
+          "Forvarm ovn til 180°C. Smør og melsteder en rund kakeform (20 cm).",
+          "I en stor bolle: bland hvetemel, sukker, kakao, bakepulver, natron, vaniljesukker og salt.",
+          "I en annen bolle: pisk sammen smeltet vegansk smør, soyadrikk, kaffe og eplecidereddik. Rør inn fint revet rødbete.",
+          "Hell våte ingredienser i de tørre. Rør forsiktig til en jevn røre – ikke overarbeid.",
+          "Hell røren i kakeformen og stek midt i ovnen i 35–40 min. Den er ferdig når en tannpirker i midten kommer ut med noen få fuktige smuler.",
+          "Avkjøl i formen i 15 min, så vend ut på en rist og la kjølne helt.",
+          "Glasur: smelt mørk sjokolade og vegansk smør sammen over vannbad eller forsiktig i mikroen. Rør inn lønnesirup til glansfull.",
+          "Hell glasuren over den kalde kaken og la den dryppe ned sidene. Topp eventuelt med kakaonibs eller et lett dryss flaksalt.",
+          "La glasuren sette seg 30 min før servering. Best dagen etter."
+        ]
+      },
+      {
+        "id": "d2",
+        "category": "dessert",
+        "name": "Bananbrød med valnøtter",
+        "subtitle": "Klassisk fuktig bananbrød med kanel og knaste valnøtter – best dagen etter",
+        "time": "70 min (60 min steking)",
+        "macros": { "kcal": 380, "protein": 6, "karb": 52, "fett": 18 },
+        "ingredients": [
+          { "a": "≈220 g", "i": "hvetemel", "n": "hvetemel", "v": 220, "u": "g" },
+          { "a": "3 store", "i": "veldig modne bananer (~330 g totalt)", "n": "banan", "v": 330, "u": "g" },
+          { "a": "≈120 g", "i": "lyst brunt sukker (muscovado eller demerara)", "n": "brunt sukker", "v": 120, "u": "g" },
+          { "a": "≈80 g", "i": "vegansk smør, smeltet", "n": "vegansk smør", "v": 80, "u": "g" },
+          { "a": "1 dl", "i": "havredrikk (~100 g)", "n": "havredrikk", "v": 100, "u": "g" },
+          { "a": "≈60 g", "i": "valnøtter, grovhakkede", "n": "valnøtter", "v": 60, "u": "g" },
+          { "a": "1 ts", "i": "bakepulver" },
+          { "a": "1 ts", "i": "natron" },
+          { "a": "1 ts", "i": "kanel" },
+          { "a": "1 ts", "i": "vaniljesukker" },
+          { "a": "½ ts", "i": "salt" }
+        ],
+        "method": [
+          "Forvarm ovn til 170°C. Kle en brødform (ca. 22×11 cm) med bakepapir.",
+          "Mos bananene godt i en bolle med gaffel – noen klumper er greit.",
+          "Pisk inn brunt sukker, smeltet vegansk smør og havredrikk. Bland til glatt.",
+          "Sikt inn hvetemel, bakepulver, natron, kanel, vaniljesukker og salt. Rør forsiktig til en jevn røre – ikke overarbeid (gir kompakt brød).",
+          "Vend inn hakkede valnøtter, behold en liten neve til topping.",
+          "Hell røren i brødformen og fordel jevnt. Strø resten av valnøttene på toppen.",
+          "Stek midt i ovnen i 55–65 min. Den er ferdig når en tannpirker i midten kommer ut tørt (eller med noen få smuler – ikke våt røre).",
+          "Avkjøl i formen i 15 min, så vend ut på en rist og la kjølne helt. Smaker enda bedre dagen etter."
+        ]
+      },
+      {
+        "id": "d3",
+        "category": "dessert",
+        "name": "Sjokolade-mousse av silken tofu",
+        "subtitle": "Silkemyk sjokolademousse på 4 ingredienser – ingen merker tofuen",
+        "time": "10 min (+ 2 timer i kjøl)",
+        "macros": { "kcal": 340, "protein": 10, "karb": 32, "fett": 18 },
+        "ingredients": [
+          { "section": "Mousse" },
+          { "a": "≈300 g", "i": "silken tofu, romtemperert", "n": "silken tofu", "v": 300, "u": "g" },
+          { "a": "≈120 g", "i": "mørk sjokolade 70% (vegansk)", "n": "mørk sjokolade", "v": 120, "u": "g" },
+          { "a": "2 ss", "i": "lønnesirup" },
+          { "a": "1 ts", "i": "vaniljesukker" },
+          { "a": "1 klype", "i": "salt" },
+          { "section": "Topping" },
+          { "a": "3 ss", "i": "vegansk piskefløte (pisket)", "n": "vegansk piskefløte", "v": 45, "u": "g" },
+          { "a": "1 neve", "i": "bringebær (~50 g)", "n": "bringebær", "v": 50, "u": "g" },
+          { "a": "", "i": "1 ts kakaonibs eller revet mørk sjokolade" }
+        ],
+        "method": [
+          "Bryt sjokoladen i biter og smelt over vannbad (eller forsiktig i mikroen i 30-sekunders intervaller, rør mellom). La avkjøle litt – ikke kokende varm.",
+          "Ha silken tofu, smeltet sjokolade, lønnesirup, vaniljesukker og en klype salt i en blender eller stavmikser-beger.",
+          "Blend kraftig i 1–2 min til helt glatt, kremet og fløyelsmykt. Skrap ned sidene et par ganger.",
+          "Fordel moussen i 2 glass eller små skåler. Sett kjølig minst 2 timer for å sette seg (kan stå over natten).",
+          "Like før servering: pisk vegansk piskefløte til myke topper.",
+          "Topp hver mousse med en klatt pisket fløte, friske bringebær og et dryss kakaonibs eller revet sjokolade."
+        ]
+      },
+      {
+        "id": "d4",
+        "category": "dessert",
+        "name": "Vegansk tiramisu",
+        "subtitle": "Italiensk klassiker med kaffe-dyppede ladyfingers og kremet kremost-fyll",
+        "time": "25 min (+ 4 timer i kjøl)",
+        "macros": { "kcal": 410, "protein": 7, "karb": 46, "fett": 20 },
+        "ingredients": [
+          { "section": "Kremost-fyll" },
+          { "a": "≈250 g", "i": "vegansk kremost, naturell", "n": "vegansk kremost", "v": 250, "u": "g" },
+          { "a": "≈150 g", "i": "vegansk piskefløte", "n": "vegansk piskefløte", "v": 150, "u": "g" },
+          { "a": "≈70 g", "i": "melis", "n": "melis", "v": 70, "u": "g" },
+          { "a": "1 ts", "i": "vaniljesukker" },
+          { "section": "Kaffe-dyppe" },
+          { "a": "2½ dl", "i": "sterk espresso eller kraftig kaffe, avkjølt" },
+          { "a": "2 ss", "i": "amaretto eller mørk rom (valgfritt)" },
+          { "a": "1 ss", "i": "lønnesirup" },
+          { "section": "Kjeks" },
+          { "a": "≈200 g", "i": "veganske ladyfingers (savoiardi)", "n": "ladyfingers", "v": 200, "u": "g" },
+          { "section": "Topping" },
+          { "a": "2 ss", "i": "kakao (usøtet)", "n": "kakao", "v": 12, "u": "g" },
+          { "a": "1 ss", "i": "revet mørk sjokolade (valgfritt)" }
+        ],
+        "method": [
+          "Bland avkjølt kaffe, amaretto/rom (hvis brukt) og lønnesirup i en grunn skål eller dyp tallerken.",
+          "I en stor bolle: pisk vegansk kremost med melis og vaniljesukker til glatt.",
+          "I en annen bolle: pisk vegansk piskefløte til stive topper.",
+          "Vend forsiktig pisket fløte inn i kremost-blandingen med en slikkepott – beveg under og opp så luften ikke piskes ut.",
+          "Dypp hver ladyfinger raskt i kaffeblandingen (1 sekund per side – de skal absorbere men ikke gå i oppløsning). Legg dem i et lag i en liten ildfast form eller bunnen av en glass-bolle.",
+          "Skje halvparten av krem-fyllet over og glatt ut jevnt.",
+          "Gjenta med et nytt lag dyppede ladyfingers, så resten av kremen på toppen.",
+          "Dekk med plastfolie og sett i kjøleskap minst 4 timer, helst over natten.",
+          "Like før servering: sikt kakao raust over toppen. Topp eventuelt med revet mørk sjokolade. Skje opp i porsjonsboller eller kutt i firkanter."
+        ]
+      },
+      {
+        "id": "d5",
+        "category": "dessert",
+        "name": "Eplekake med kanelstreusel",
+        "subtitle": "Skandinavisk-tysk klassiker – serveres lun med vegansk vaniljedessert",
+        "time": "60 min (45 min steking)",
+        "macros": { "kcal": 440, "protein": 5, "karb": 64, "fett": 18 },
+        "ingredients": [
+          { "section": "Deig" },
+          { "a": "≈200 g", "i": "hvetemel", "n": "hvetemel", "v": 200, "u": "g" },
+          { "a": "≈100 g", "i": "sukker", "n": "sukker", "v": 100, "u": "g" },
+          { "a": "≈100 g", "i": "vegansk smør, smeltet", "n": "vegansk smør", "v": 100, "u": "g" },
+          { "a": "1 dl", "i": "havredrikk (~100 g)", "n": "havredrikk", "v": 100, "u": "g" },
+          { "a": "1½ ts", "i": "bakepulver" },
+          { "a": "1 ts", "i": "vaniljesukker" },
+          { "a": "½ ts", "i": "salt" },
+          { "section": "Eple-lag" },
+          { "a": "3 medium", "i": "skarpe epler, f.eks. Aroma (~360 g totalt), i skiver", "n": "eple", "v": 360, "u": "g" },
+          { "a": "1 ts", "i": "kanel" },
+          { "a": "1 ss", "i": "sitronsaft" },
+          { "section": "Kanelstreusel" },
+          { "a": "≈60 g", "i": "hvetemel", "n": "hvetemel", "v": 60, "u": "g" },
+          { "a": "≈50 g", "i": "lyst brunt sukker", "n": "brunt sukker", "v": 50, "u": "g" },
+          { "a": "≈40 g", "i": "vegansk smør, kaldt", "n": "vegansk smør", "v": 40, "u": "g" },
+          { "a": "1 ts", "i": "kanel" },
+          { "section": "Servering" },
+          { "a": "≈100 g", "i": "vegansk vaniljedessert", "n": "vegansk vaniljedessert", "v": 100, "u": "g" }
+        ],
+        "method": [
+          "Forvarm ovn til 180°C. Smør en rund kakeform eller springform (22–24 cm).",
+          "Deig: bland hvetemel, sukker, bakepulver, vaniljesukker og salt i en bolle. Tilsett smeltet vegansk smør og havredrikk. Rør til en jevn røre. Press røren ut i bunnen av formen.",
+          "Eple-lag: skjær eplene i tynne skiver og vend dem med sitronsaft og kanel.",
+          "Legg eple-skivene tett i tett over deigen i en pen rosett eller bare jevnt fordelt.",
+          "Streusel: bland hvetemel, brunt sukker og kanel i en bolle. Smuldre i det kalde veganske smøret med fingertuppene til klumper på størrelse med erter dannes.",
+          "Dryss streuselen jevnt over eplene.",
+          "Stek midt i ovnen i 40–45 min til streuselen er gyllen og eplene er møre (sjekk med en kniv eller tannpirker).",
+          "La hvile 15 min – kaken er best lun, ikke kokende varm.",
+          "Server med en klatt vegansk vaniljedessert ved siden av hver porsjon."
+        ]
+      }
+    ]
+  }
+}
